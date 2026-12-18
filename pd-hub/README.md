@@ -1,5 +1,7 @@
 # USB-C PD Hub (fabPlane)
 
+- **Prompt author:** Michael W. ([@Michaelskywal](https://x.com/Michaelskywal))
+- **Original repo:** [mgwalkerjr95/ai-pcb-layout-boards (`pd-hub`)](https://github.com/mgwalkerjr95/ai-pcb-layout-boards/tree/main/pd-hub)
 - **Date:** 2026-12-18
 - **Model:** GPT-6.3 Astra (High reasoning)
 - **Runtime:** 26m 18s (26.3 min)

@@ -1,5 +1,7 @@
 # USB-C to M.2 NVMe (fabPlane)
 
+- **Prompt author:** Michael W. ([@Michaelskywal](https://x.com/Michaelskywal))
+- **Original repo:** [mgwalkerjr95/ai-pcb-layout-boards (`nvme/prompt-start`)](https://github.com/mgwalkerjr95/ai-pcb-layout-boards/tree/main/nvme/prompt-start)
 - **Date:** 2026-12-17
 - **Model:** GPT-6.3 Astra (High reasoning)
 - **Runtime:** 22m 50s (22.84 min)
