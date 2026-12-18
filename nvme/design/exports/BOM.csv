@@ -1,0 +1,25 @@
+References,Qty,Value / MPN,Footprint,Specification / assembly
+U1,1,JMS583,Adapter:JMS583_QFN64_8x8_P0.4_EP4.46,"JMicron QFN64, verify firmware and silicon revision"
+J1,1,105450-0101,Connector_USB:USB_C_Receptacle_Molex_105450-0101,Molex USB-C 24 contact
+J2,1,1-2199230-6,Adapter:TE_1-2199230-6_KeyM,"TE M.2 M key 4.2 mm, 2280"
+H1,1,M2 / 2280,MountingHole:MountingHole_2.2mm_M2_Pad,"M2 screw, 2.48 mm spacer and nut, verify seated height"
+U2,1,TPS563201DDCR,Package_TO_SOT_SMD:SOT-23-6,TI 3 A synchronous buck
+L1,1,2.2uH,Inductor_SMD:L_Coilcraft_XAL4020-XXX,"Coilcraft XAL4020-222MEC, confirm Isat >4 A"
+L2,1,4.7uH,Inductor_SMD:L_Sunlord_SWPA3015S,"SWPA3015S4R7MT, check peak current"
+Y1,1,25MHz,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,"CL 10pF, total tolerance ±30 ppm or better, tune on bench"
+U3,1,W25Q80DVSNIG,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,"Winbond 8 Mbit, program with compatible JMS583 image before fitting"
+"C1, C2, C3, C4",4,220n,Capacitor_SMD:C_0402_1005Metric,"X5R or X7R 10V min, check DC bias"
+"C5, C6, C7, C8, C10, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C37",22,100n,Capacitor_SMD:C_0402_1005Metric,"X5R or X7R 10V min, check DC bias"
+"C9, C14, C35, C36",4,10u,Capacitor_SMD:C_0805_2012Metric,"X5R or X7R 10V min, check DC bias"
+"C11, C12",2,22u,Capacitor_SMD:C_1206_3216Metric,"X5R or X7R 10V min, check DC bias"
+R1,1,33.2k,Resistor_SMD:R_0402_1005Metric,1% thick film
+"R2, R9",2,10k,Resistor_SMD:R_0402_1005Metric,1% thick film
+C13,1,4.7u,Capacitor_SMD:C_0402_1005Metric,"X5R or X7R 10V min, check DC bias"
+"C15, C38",2,1u,Capacitor_SMD:C_0402_1005Metric,"X5R or X7R 10V min, check DC bias"
+"R3, R4",2,5.1k,Resistor_SMD:R_0402_1005Metric,1% thick film
+R5,1,12k,Resistor_SMD:R_0402_1005Metric,1% thick film
+R6,1,68k,Resistor_SMD:R_0402_1005Metric,1% thick film
+C16,1,4.7u,Capacitor_SMD:C_0603_1608Metric,"X5R or X7R 10V min, check DC bias"
+R7,1,15k,Resistor_SMD:R_0402_1005Metric,1% thick film
+R8,1,22k,Resistor_SMD:R_0402_1005Metric,1% thick film
+"C17, C18",2,15p,Capacitor_SMD:C_0402_1005Metric,C0G 25V

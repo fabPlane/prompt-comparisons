@@ -1,0 +1,6 @@
++3V3  grid 0.10 mm  5.902 mOhm  17.71 mV at 3 A  53.1 mW
++3V3  grid 0.06 mm  5.862 mOhm  17.58 mV at 3 A  52.8 mW
++3V3  grid 0.04 mm  5.797 mOhm  17.39 mV at 3 A  52.2 mW
+VBUS  grid 0.10 mm  4.544 mOhm  13.63 mV at 3 A  40.9 mW
+VBUS  grid 0.06 mm  4.357 mOhm  13.07 mV at 3 A  39.2 mW
+VBUS  grid 0.04 mm  4.360 mOhm  13.08 mV at 3 A  39.2 mW

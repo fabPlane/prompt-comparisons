@@ -1,0 +1,29 @@
+{
+  "name": "NVMe-10 Rev A",
+  "root": "../design/exports/cam",
+  "copper": {
+    "L1": "gerbers/board-F_Cu.gtl",
+    "L2": "gerbers/board-In1_Cu.g1",
+    "L3": "gerbers/board-In2_Cu.g2",
+    "L4": "gerbers/board-B_Cu.gbl"
+  },
+  "plated_drills": [
+    "drill/board-PTH.drl"
+  ],
+  "nonplated_drills": [
+    "drill/board-NPTH.drl"
+  ],
+  "profile": "gerbers/board-Edge_Cuts.gm1",
+  "mask": {
+    "top": "gerbers/board-F_Mask.gts",
+    "bottom": "gerbers/board-B_Mask.gbs"
+  },
+  "paste": {
+    "top": "gerbers/board-F_Paste.gtp",
+    "bottom": "gerbers/board-B_Paste.gbp"
+  },
+  "netlist": "pads.json",
+  "special_handling": [
+    "Delivered Gerbers and drills. Pad positions extracted on a KiCad 10.0 compatibility copy."
+  ]
+}

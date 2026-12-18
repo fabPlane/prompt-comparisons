@@ -1,0 +1,26 @@
+{
+ "name": "fabPlane, USB-C PD hub",
+ "root": "../design/exports/cam",
+ "copper": {
+  "L1": "board-F_Cu.gbr",
+  "L2": "board-In1_Cu.gbr",
+  "L3": "board-In2_Cu.gbr",
+  "L4": "board-B_Cu.gbr"
+ },
+ "plated_drills": [
+  "board-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "board-NPTH.drl"
+ ],
+ "profile": "board-Edge_Cuts.gbr",
+ "mask": {
+  "top": "board-F_Mask.gbr",
+  "bottom": "board-B_Mask.gbr"
+ },
+ "paste": {
+  "top": "board-F_Paste.gbr",
+  "bottom": "board-B_Paste.gbr"
+ },
+ "netlist": "netlist_fabplane.json"
+}

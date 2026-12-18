@@ -1,0 +1,4 @@
+PTH 202 round holes matched, slots (Gerber XY, length, width) [((1.77, -17.28), 2.1, 0.6), ((1.77, -25.92), 2.1, 0.6), ((7.13, -17.28), 1.6, 0.6), ((7.13, -25.92), 1.6, 0.6)]
+NPTH 2 round holes matched, slots (Gerber XY, length, width) []
+Edge centreline 110 x 28 mm
+284 clean CAM probes, prior to drill subtraction

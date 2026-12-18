@@ -1,0 +1,7938 @@
+{
+ "format": "judge-netlist-1",
+ "source": "../design/board.kicad_pcb",
+ "coordinate_note": "KiCad board x kept, y negated, to match KiCad's Gerber export",
+ "pads": [
+  {
+   "ref": "C9",
+   "pin": "1",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 3.65,
+   "y": -13.35,
+   "probes": [
+    [
+     3.65,
+     -13.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    1.45
+   ]
+  },
+  {
+   "ref": "C9",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 5.55,
+   "y": -13.35,
+   "probes": [
+    [
+     5.55,
+     -13.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    1.45
+   ]
+  },
+  {
+   "ref": "C1",
+   "pin": "1",
+   "net": "PT0_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 20.37,
+   "y": -10.68,
+   "probes": [
+    [
+     20.37,
+     -10.68
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C1",
+   "pin": "2",
+   "net": "PCIE_TX0_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 21.33,
+   "y": -10.68,
+   "probes": [
+    [
+     21.33,
+     -10.68
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "R9",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 20.95,
+   "y": -5.94,
+   "probes": [
+    [
+     20.95,
+     -5.94
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R9",
+   "pin": "2",
+   "net": "CLKREQ#",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 20.95,
+   "y": -6.96,
+   "probes": [
+    [
+     20.95,
+     -6.96
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "L2",
+   "pin": "1",
+   "net": "CORE_SW",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 11.45,
+   "y": -5.5,
+   "probes": [
+    [
+     11.45,
+     -5.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    2.7
+   ]
+  },
+  {
+   "ref": "L2",
+   "pin": "2",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 9.15,
+   "y": -5.5,
+   "probes": [
+    [
+     9.15,
+     -5.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    2.7
+   ]
+  },
+  {
+   "ref": "C13",
+   "pin": "1",
+   "net": "LDO33",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.96,
+   "y": -17.39,
+   "probes": [
+    [
+     10.96,
+     -17.39
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C13",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.96,
+   "y": -18.35,
+   "probes": [
+    [
+     10.96,
+     -18.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "R2",
+   "pin": "1",
+   "net": "FB",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 8.45,
+   "y": -12.44,
+   "probes": [
+    [
+     8.45,
+     -12.44
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R2",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 8.45,
+   "y": -13.46,
+   "probes": [
+    [
+     8.45,
+     -13.46
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "U2",
+   "pin": "1",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 4.6625,
+   "y": -9.65,
+   "probes": [
+    [
+     4.6625,
+     -9.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.325,
+    0.6
+   ]
+  },
+  {
+   "ref": "U2",
+   "pin": "2",
+   "net": "SW",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 4.6625,
+   "y": -10.6,
+   "probes": [
+    [
+     4.6625,
+     -10.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.325,
+    0.6
+   ]
+  },
+  {
+   "ref": "U2",
+   "pin": "3",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 4.6625,
+   "y": -11.55,
+   "probes": [
+    [
+     4.6625,
+     -11.55
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.325,
+    0.6
+   ]
+  },
+  {
+   "ref": "U2",
+   "pin": "4",
+   "net": "FB",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.9375,
+   "y": -11.55,
+   "probes": [
+    [
+     6.9375,
+     -11.55
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.325,
+    0.6
+   ]
+  },
+  {
+   "ref": "U2",
+   "pin": "5",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.9375,
+   "y": -10.6,
+   "probes": [
+    [
+     6.9375,
+     -10.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.325,
+    0.6
+   ]
+  },
+  {
+   "ref": "U2",
+   "pin": "6",
+   "net": "BOOT",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.9375,
+   "y": -9.65,
+   "probes": [
+    [
+     6.9375,
+     -9.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.325,
+    0.6
+   ]
+  },
+  {
+   "ref": "C11",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 1.025,
+   "y": -2.0,
+   "probes": [
+    [
+     1.025,
+     -2.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.15,
+    1.8
+   ]
+  },
+  {
+   "ref": "C11",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 3.975,
+   "y": -2.0,
+   "probes": [
+    [
+     3.975,
+     -2.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.15,
+    1.8
+   ]
+  },
+  {
+   "ref": "C4",
+   "pin": "1",
+   "net": "PT1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 20.37,
+   "y": -14.63,
+   "probes": [
+    [
+     20.37,
+     -14.63
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C4",
+   "pin": "2",
+   "net": "PCIE_TX1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 21.33,
+   "y": -14.63,
+   "probes": [
+    [
+     21.33,
+     -14.63
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "",
+   "net": null,
+   "kind": "npth",
+   "layers": [],
+   "x": 28.5,
+   "y": -24.0,
+   "probes": [
+    [
+     28.5,
+     -24.0
+    ]
+   ],
+   "drill": [
+    1.1,
+    1.1
+   ],
+   "size": [
+    1.1,
+    1.1
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "",
+   "net": null,
+   "kind": "npth",
+   "layers": [],
+   "x": 28.5,
+   "y": -4.0,
+   "probes": [
+    [
+     28.5,
+     -4.0
+    ]
+   ],
+   "drill": [
+    1.6,
+    1.6
+   ],
+   "size": [
+    1.6,
+    1.6
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "1",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -23.25,
+   "probes": [
+    [
+     23.225,
+     -23.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "2",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -23.0,
+   "probes": [
+    [
+     30.775,
+     -23.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "3",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -22.75,
+   "probes": [
+    [
+     23.225,
+     -22.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "4",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -22.5,
+   "probes": [
+    [
+     30.775,
+     -22.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "5",
+   "net": "unconnected-(J2-DNU-Pad5)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -22.25,
+   "probes": [
+    [
+     23.225,
+     -22.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "6",
+   "net": "unconnected-(J2-DNU-Pad6)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -22.0,
+   "probes": [
+    [
+     30.775,
+     -22.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "7",
+   "net": "unconnected-(J2-DNU-Pad7)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -21.75,
+   "probes": [
+    [
+     23.225,
+     -21.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "8",
+   "net": "unconnected-(J2-DNU-Pad8)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -21.5,
+   "probes": [
+    [
+     30.775,
+     -21.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "9",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -21.25,
+   "probes": [
+    [
+     23.225,
+     -21.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "10",
+   "net": "unconnected-(J2-DNU-Pad10)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -21.0,
+   "probes": [
+    [
+     30.775,
+     -21.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "11",
+   "net": "unconnected-(J2-DNU-Pad11)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -20.75,
+   "probes": [
+    [
+     23.225,
+     -20.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "12",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -20.5,
+   "probes": [
+    [
+     30.775,
+     -20.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "13",
+   "net": "unconnected-(J2-DNU-Pad13)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -20.25,
+   "probes": [
+    [
+     23.225,
+     -20.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "14",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -20.0,
+   "probes": [
+    [
+     30.775,
+     -20.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "15",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -19.75,
+   "probes": [
+    [
+     23.225,
+     -19.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "16",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -19.5,
+   "probes": [
+    [
+     30.775,
+     -19.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "17",
+   "net": "unconnected-(J2-DNU-Pad17)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -19.25,
+   "probes": [
+    [
+     23.225,
+     -19.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "18",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -19.0,
+   "probes": [
+    [
+     30.775,
+     -19.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "19",
+   "net": "unconnected-(J2-DNU-Pad19)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -18.75,
+   "probes": [
+    [
+     23.225,
+     -18.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "20",
+   "net": "unconnected-(J2-DNU-Pad20)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -18.5,
+   "probes": [
+    [
+     30.775,
+     -18.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "21",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -18.25,
+   "probes": [
+    [
+     23.225,
+     -18.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "22",
+   "net": "unconnected-(J2-DNU-Pad22)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -18.0,
+   "probes": [
+    [
+     30.775,
+     -18.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "23",
+   "net": "unconnected-(J2-DNU-Pad23)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -17.75,
+   "probes": [
+    [
+     23.225,
+     -17.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "24",
+   "net": "unconnected-(J2-DNU-Pad24)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -17.5,
+   "probes": [
+    [
+     30.775,
+     -17.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "25",
+   "net": "unconnected-(J2-DNU-Pad25)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -17.25,
+   "probes": [
+    [
+     23.225,
+     -17.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "26",
+   "net": "unconnected-(J2-DNU-Pad26)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -17.0,
+   "probes": [
+    [
+     30.775,
+     -17.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "27",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -16.75,
+   "probes": [
+    [
+     23.225,
+     -16.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "28",
+   "net": "unconnected-(J2-DNU-Pad28)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -16.5,
+   "probes": [
+    [
+     30.775,
+     -16.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "29",
+   "net": "PCIE_RX1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -16.25,
+   "probes": [
+    [
+     23.225,
+     -16.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "30",
+   "net": "unconnected-(J2-DNU-Pad30)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -16.0,
+   "probes": [
+    [
+     30.775,
+     -16.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "31",
+   "net": "PCIE_RX1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -15.75,
+   "probes": [
+    [
+     23.225,
+     -15.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "32",
+   "net": "unconnected-(J2-DNU-Pad32)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -15.5,
+   "probes": [
+    [
+     30.775,
+     -15.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "33",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -15.25,
+   "probes": [
+    [
+     23.225,
+     -15.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "34",
+   "net": "unconnected-(J2-DNU-Pad34)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -15.0,
+   "probes": [
+    [
+     30.775,
+     -15.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "35",
+   "net": "PCIE_TX1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -14.75,
+   "probes": [
+    [
+     23.225,
+     -14.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "36",
+   "net": "unconnected-(J2-DNU-Pad36)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -14.5,
+   "probes": [
+    [
+     30.775,
+     -14.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "37",
+   "net": "PCIE_TX1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -14.25,
+   "probes": [
+    [
+     23.225,
+     -14.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "38",
+   "net": "unconnected-(J2-DNU-Pad38)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -14.0,
+   "probes": [
+    [
+     30.775,
+     -14.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "39",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -13.75,
+   "probes": [
+    [
+     23.225,
+     -13.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "40",
+   "net": "unconnected-(J2-DNU-Pad40)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -13.5,
+   "probes": [
+    [
+     30.775,
+     -13.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "41",
+   "net": "PCIE_RX0_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -13.25,
+   "probes": [
+    [
+     23.225,
+     -13.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "42",
+   "net": "unconnected-(J2-DNU-Pad42)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -13.0,
+   "probes": [
+    [
+     30.775,
+     -13.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "43",
+   "net": "PCIE_RX0_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -12.75,
+   "probes": [
+    [
+     23.225,
+     -12.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "44",
+   "net": "unconnected-(J2-DNU-Pad44)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -12.5,
+   "probes": [
+    [
+     30.775,
+     -12.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "45",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -12.25,
+   "probes": [
+    [
+     23.225,
+     -12.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "46",
+   "net": "unconnected-(J2-DNU-Pad46)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -12.0,
+   "probes": [
+    [
+     30.775,
+     -12.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "47",
+   "net": "PCIE_TX0_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -11.75,
+   "probes": [
+    [
+     23.225,
+     -11.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "48",
+   "net": "unconnected-(J2-DNU-Pad48)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -11.5,
+   "probes": [
+    [
+     30.775,
+     -11.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "49",
+   "net": "PCIE_TX0_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -11.25,
+   "probes": [
+    [
+     23.225,
+     -11.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "50",
+   "net": "PERST#",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -11.0,
+   "probes": [
+    [
+     30.775,
+     -11.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "51",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -10.75,
+   "probes": [
+    [
+     23.225,
+     -10.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "52",
+   "net": "CLKREQ#",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -10.5,
+   "probes": [
+    [
+     30.775,
+     -10.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "53",
+   "net": "REFCLK_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -10.25,
+   "probes": [
+    [
+     23.225,
+     -10.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "54",
+   "net": "unconnected-(J2-DNU-Pad54)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -10.0,
+   "probes": [
+    [
+     30.775,
+     -10.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "55",
+   "net": "REFCLK_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -9.75,
+   "probes": [
+    [
+     23.225,
+     -9.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "56",
+   "net": "unconnected-(J2-DNU-Pad56)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -9.5,
+   "probes": [
+    [
+     30.775,
+     -9.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "57",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -9.25,
+   "probes": [
+    [
+     23.225,
+     -9.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "58",
+   "net": "unconnected-(J2-DNU-Pad58)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -9.0,
+   "probes": [
+    [
+     30.775,
+     -9.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "67",
+   "net": "unconnected-(J2-DNU-Pad67)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -6.75,
+   "probes": [
+    [
+     23.225,
+     -6.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "68",
+   "net": "unconnected-(J2-DNU-Pad68)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -6.5,
+   "probes": [
+    [
+     30.775,
+     -6.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "69",
+   "net": "unconnected-(J2-DNU-Pad69)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -6.25,
+   "probes": [
+    [
+     23.225,
+     -6.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "70",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -6.0,
+   "probes": [
+    [
+     30.775,
+     -6.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "71",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -5.75,
+   "probes": [
+    [
+     23.225,
+     -5.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "72",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -5.5,
+   "probes": [
+    [
+     30.775,
+     -5.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "73",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -5.25,
+   "probes": [
+    [
+     23.225,
+     -5.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "74",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 30.775,
+   "y": -5.0,
+   "probes": [
+    [
+     30.775,
+     -5.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "75",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.225,
+   "y": -4.75,
+   "probes": [
+    [
+     23.225,
+     -4.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    1.55
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "MP",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.825,
+   "y": -24.35,
+   "probes": [
+    [
+     23.825,
+     -24.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.2,
+    2.75
+   ]
+  },
+  {
+   "ref": "J2",
+   "pin": "MP",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 23.825,
+   "y": -3.65,
+   "probes": [
+    [
+     23.825,
+     -3.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.2,
+    2.75
+   ]
+  },
+  {
+   "ref": "R8",
+   "pin": "1",
+   "net": "BUS_SENSE",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 9.5,
+   "y": -11.79,
+   "probes": [
+    [
+     9.5,
+     -11.79
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R8",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 9.5,
+   "y": -12.81,
+   "probes": [
+    [
+     9.5,
+     -12.81
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "C3",
+   "pin": "1",
+   "net": "PT1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 20.37,
+   "y": -13.68,
+   "probes": [
+    [
+     20.37,
+     -13.68
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C3",
+   "pin": "2",
+   "net": "PCIE_TX1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 21.33,
+   "y": -13.68,
+   "probes": [
+    [
+     21.33,
+     -13.68
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "Y1",
+   "pin": "1",
+   "net": "XI",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 19.0,
+   "y": -3.95,
+   "probes": [
+    [
+     19.0,
+     -3.95
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "ref": "Y1",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 16.8,
+   "y": -3.95,
+   "probes": [
+    [
+     16.8,
+     -3.95
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "ref": "Y1",
+   "pin": "3",
+   "net": "XO",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 16.8,
+   "y": -5.65,
+   "probes": [
+    [
+     16.8,
+     -5.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "ref": "Y1",
+   "pin": "4",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 19.0,
+   "y": -5.65,
+   "probes": [
+    [
+     19.0,
+     -5.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "ref": "C6",
+   "pin": "1",
+   "net": "UT1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.5,
+   "y": -17.67,
+   "probes": [
+    [
+     13.5,
+     -17.67
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C6",
+   "pin": "2",
+   "net": "USB_TX1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.5,
+   "y": -18.63,
+   "probes": [
+    [
+     13.5,
+     -18.63
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C18",
+   "pin": "1",
+   "net": "XO",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 16.93,
+   "y": -2.4,
+   "probes": [
+    [
+     16.93,
+     -2.4
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C18",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 15.97,
+   "y": -2.4,
+   "probes": [
+    [
+     15.97,
+     -2.4
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C17",
+   "pin": "1",
+   "net": "XI",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.47,
+   "y": -2.4,
+   "probes": [
+    [
+     18.47,
+     -2.4
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C17",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 19.43,
+   "y": -2.4,
+   "probes": [
+    [
+     19.43,
+     -2.4
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C38",
+   "pin": "1",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 5.17,
+   "y": -15.05,
+   "probes": [
+    [
+     5.17,
+     -15.05
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C38",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.13,
+   "y": -15.05,
+   "probes": [
+    [
+     6.13,
+     -15.05
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "R1",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 8.52,
+   "y": -10.34,
+   "probes": [
+    [
+     8.52,
+     -10.34
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R1",
+   "pin": "2",
+   "net": "FB",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 8.52,
+   "y": -11.36,
+   "probes": [
+    [
+     8.52,
+     -11.36
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "C12",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 5.875,
+   "y": -2.0,
+   "probes": [
+    [
+     5.875,
+     -2.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.15,
+    1.8
+   ]
+  },
+  {
+   "ref": "C12",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 8.825,
+   "y": -2.0,
+   "probes": [
+    [
+     8.825,
+     -2.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.15,
+    1.8
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A1",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -18.6,
+   "probes": [
+    [
+     7.54,
+     -18.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A2",
+   "net": "USB_TX1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -19.1,
+   "probes": [
+    [
+     7.54,
+     -19.1
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A3",
+   "net": "USB_TX1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -19.6,
+   "probes": [
+    [
+     7.54,
+     -19.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A4",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -20.1,
+   "probes": [
+    [
+     7.54,
+     -20.1
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A5",
+   "net": "CC1",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -20.6,
+   "probes": [
+    [
+     7.54,
+     -20.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A6",
+   "net": "USB_D+",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -21.1,
+   "probes": [
+    [
+     7.54,
+     -21.1
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A7",
+   "net": "USB_D-",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -22.1,
+   "probes": [
+    [
+     7.54,
+     -22.1
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A8",
+   "net": "unconnected-(J1-SBU-PadA8)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -22.6,
+   "probes": [
+    [
+     7.54,
+     -22.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A9",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -23.1,
+   "probes": [
+    [
+     7.54,
+     -23.1
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A10",
+   "net": "USB_RX2_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -23.6,
+   "probes": [
+    [
+     7.54,
+     -23.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A11",
+   "net": "USB_RX2_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -24.1,
+   "probes": [
+    [
+     7.54,
+     -24.1
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "A12",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.54,
+   "y": -24.6,
+   "probes": [
+    [
+     7.54,
+     -24.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B1",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -24.7,
+   "probes": [
+    [
+     6.24,
+     -24.7
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B2",
+   "net": "USB_TX2_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -23.85,
+   "probes": [
+    [
+     6.24,
+     -23.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B3",
+   "net": "USB_TX2_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -23.35,
+   "probes": [
+    [
+     6.24,
+     -23.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B4",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -22.85,
+   "probes": [
+    [
+     6.24,
+     -22.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B5",
+   "net": "CC2",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -22.35,
+   "probes": [
+    [
+     6.24,
+     -22.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B6",
+   "net": "USB_D+",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -21.85,
+   "probes": [
+    [
+     6.24,
+     -21.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B7",
+   "net": "USB_D-",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -21.35,
+   "probes": [
+    [
+     6.24,
+     -21.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B8",
+   "net": "unconnected-(J1-SBU-PadB8)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -20.85,
+   "probes": [
+    [
+     6.24,
+     -20.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B9",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -20.35,
+   "probes": [
+    [
+     6.24,
+     -20.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B10",
+   "net": "USB_RX1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -19.85,
+   "probes": [
+    [
+     6.24,
+     -19.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B11",
+   "net": "USB_RX1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -19.35,
+   "probes": [
+    [
+     6.24,
+     -19.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B12",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.24,
+   "y": -18.5,
+   "probes": [
+    [
+     6.24,
+     -18.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    0.7
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "S1",
+   "net": "GND",
+   "kind": "pth",
+   "layers": [
+    "L1",
+    "L4"
+   ],
+   "x": 7.13,
+   "y": -17.28,
+   "probes": [
+    [
+     7.13,
+     -17.28
+    ]
+   ],
+   "drill": [
+    0.6,
+    1.6
+   ],
+   "size": [
+    1.1,
+    2.1
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "S1",
+   "net": "GND",
+   "kind": "pth",
+   "layers": [
+    "L1",
+    "L4"
+   ],
+   "x": 1.77,
+   "y": -17.28,
+   "probes": [
+    [
+     1.77,
+     -17.28
+    ]
+   ],
+   "drill": [
+    0.6,
+    2.1
+   ],
+   "size": [
+    1.1,
+    2.6
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "S1",
+   "net": "GND",
+   "kind": "pth",
+   "layers": [
+    "L1",
+    "L4"
+   ],
+   "x": 7.13,
+   "y": -25.92,
+   "probes": [
+    [
+     7.13,
+     -25.92
+    ]
+   ],
+   "drill": [
+    0.6,
+    1.6
+   ],
+   "size": [
+    1.1,
+    2.1
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "S1",
+   "net": "GND",
+   "kind": "pth",
+   "layers": [
+    "L1",
+    "L4"
+   ],
+   "x": 1.77,
+   "y": -25.92,
+   "probes": [
+    [
+     1.77,
+     -25.92
+    ]
+   ],
+   "drill": [
+    0.6,
+    2.1
+   ],
+   "size": [
+    1.1,
+    2.6
+   ]
+  },
+  {
+   "ref": "C37",
+   "pin": "1",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.25,
+   "y": -13.02,
+   "probes": [
+    [
+     7.25,
+     -13.02
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C37",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 7.25,
+   "y": -13.98,
+   "probes": [
+    [
+     7.25,
+     -13.98
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "H1",
+   "pin": "1",
+   "net": "GND",
+   "kind": "pth",
+   "layers": [
+    "L1",
+    "L4"
+   ],
+   "x": 106.75,
+   "y": -14.0,
+   "probes": [
+    [
+     106.75,
+     -14.0
+    ]
+   ],
+   "drill": [
+    2.2,
+    2.2
+   ],
+   "size": [
+    4.4,
+    4.4
+   ]
+  },
+  {
+   "ref": "C15",
+   "pin": "1",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 9.48,
+   "y": -8.35,
+   "probes": [
+    [
+     9.48,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C15",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 8.52,
+   "y": -8.35,
+   "probes": [
+    [
+     8.52,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C5",
+   "pin": "1",
+   "net": "UT1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 12.55,
+   "y": -17.67,
+   "probes": [
+    [
+     12.55,
+     -17.67
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C5",
+   "pin": "2",
+   "net": "USB_TX1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 12.55,
+   "y": -18.63,
+   "probes": [
+    [
+     12.55,
+     -18.63
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C14",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.65,
+   "y": -6.3,
+   "probes": [
+    [
+     13.65,
+     -6.3
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    1.45
+   ]
+  },
+  {
+   "ref": "C14",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.65,
+   "y": -4.4,
+   "probes": [
+    [
+     13.65,
+     -4.4
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    1.45
+   ]
+  },
+  {
+   "ref": "R7",
+   "pin": "1",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 8.49,
+   "y": -14.95,
+   "probes": [
+    [
+     8.49,
+     -14.95
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R7",
+   "pin": "2",
+   "net": "BUS_SENSE",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 9.51,
+   "y": -14.95,
+   "probes": [
+    [
+     9.51,
+     -14.95
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "C2",
+   "pin": "1",
+   "net": "PT0_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 20.37,
+   "y": -11.63,
+   "probes": [
+    [
+     20.37,
+     -11.63
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C2",
+   "pin": "2",
+   "net": "PCIE_TX0_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 21.33,
+   "y": -11.63,
+   "probes": [
+    [
+     21.33,
+     -11.63
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C20",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 15.25,
+   "y": -6.88,
+   "probes": [
+    [
+     15.25,
+     -6.88
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C20",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 15.25,
+   "y": -5.92,
+   "probes": [
+    [
+     15.25,
+     -5.92
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "L1",
+   "pin": "1",
+   "net": "SW",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 2.35,
+   "y": -7.285,
+   "probes": [
+    [
+     2.35,
+     -7.285
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.98,
+    3.4
+   ]
+  },
+  {
+   "ref": "L1",
+   "pin": "2",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 2.35,
+   "y": -4.915,
+   "probes": [
+    [
+     2.35,
+     -4.915
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.98,
+    3.4
+   ]
+  },
+  {
+   "ref": "C10",
+   "pin": "1",
+   "net": "BOOT",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 6.48,
+   "y": -8.199999,
+   "probes": [
+    [
+     6.48,
+     -8.199999
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C10",
+   "pin": "2",
+   "net": "SW",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 5.52,
+   "y": -8.199999,
+   "probes": [
+    [
+     5.52,
+     -8.199999
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "1",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -9.25,
+   "probes": [
+    [
+     10.95,
+     -9.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "2",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -9.65,
+   "probes": [
+    [
+     10.95,
+     -9.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "3",
+   "net": "SPI_MISO",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -10.05,
+   "probes": [
+    [
+     10.95,
+     -10.05
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "4",
+   "net": "SPI_CLK",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -10.45,
+   "probes": [
+    [
+     10.95,
+     -10.45
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "5",
+   "net": "SPI_MOSI",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -10.85,
+   "probes": [
+    [
+     10.95,
+     -10.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "6",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -11.25,
+   "probes": [
+    [
+     10.95,
+     -11.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "7",
+   "net": "SPI_CS#",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -11.65,
+   "probes": [
+    [
+     10.95,
+     -11.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "8",
+   "net": "unconnected-(U1-GPIO4-Pad8)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -12.05,
+   "probes": [
+    [
+     10.95,
+     -12.05
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "9",
+   "net": "unconnected-(U1-GPIO5-Pad9)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -12.45,
+   "probes": [
+    [
+     10.95,
+     -12.45
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "10",
+   "net": "BUS_SENSE",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -12.85,
+   "probes": [
+    [
+     10.95,
+     -12.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "11",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -13.25,
+   "probes": [
+    [
+     10.95,
+     -13.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "12",
+   "net": "unconnected-(U1-GPIO7-Pad12)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -13.65,
+   "probes": [
+    [
+     10.95,
+     -13.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "13",
+   "net": "unconnected-(U1-GPIO8-Pad13)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -14.05,
+   "probes": [
+    [
+     10.95,
+     -14.05
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "14",
+   "net": "unconnected-(U1-GPIO9-Pad14)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -14.45,
+   "probes": [
+    [
+     10.95,
+     -14.45
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "15",
+   "net": "RESET#",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -14.85,
+   "probes": [
+    [
+     10.95,
+     -14.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "16",
+   "net": "VBUS",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 10.95,
+   "y": -15.25,
+   "probes": [
+    [
+     10.95,
+     -15.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "17",
+   "net": "USB_D-",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 11.85,
+   "y": -16.15,
+   "probes": [
+    [
+     11.85,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "18",
+   "net": "USB_D+",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 12.25,
+   "y": -16.15,
+   "probes": [
+    [
+     12.25,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "19",
+   "net": "LDO33",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 12.65,
+   "y": -16.15,
+   "probes": [
+    [
+     12.65,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "20",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.05,
+   "y": -16.15,
+   "probes": [
+    [
+     13.05,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "21",
+   "net": "UT1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.45,
+   "y": -16.15,
+   "probes": [
+    [
+     13.45,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "22",
+   "net": "UT1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.85,
+   "y": -16.15,
+   "probes": [
+    [
+     13.85,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "23",
+   "net": "UT2_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 14.25,
+   "y": -16.15,
+   "probes": [
+    [
+     14.25,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "24",
+   "net": "UT2_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 14.65,
+   "y": -16.15,
+   "probes": [
+    [
+     14.65,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "25",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 15.05,
+   "y": -16.15,
+   "probes": [
+    [
+     15.05,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "26",
+   "net": "USB_RX1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 15.45,
+   "y": -16.15,
+   "probes": [
+    [
+     15.45,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "27",
+   "net": "USB_RX1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 15.85,
+   "y": -16.15,
+   "probes": [
+    [
+     15.85,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "28",
+   "net": "USB_RX2_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 16.25,
+   "y": -16.15,
+   "probes": [
+    [
+     16.25,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "29",
+   "net": "USB_RX2_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 16.65,
+   "y": -16.15,
+   "probes": [
+    [
+     16.65,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "30",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 17.05,
+   "y": -16.15,
+   "probes": [
+    [
+     17.05,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "31",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 17.45,
+   "y": -16.15,
+   "probes": [
+    [
+     17.45,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "32",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 17.85,
+   "y": -16.15,
+   "probes": [
+    [
+     17.85,
+     -16.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "33",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -15.25,
+   "probes": [
+    [
+     18.75,
+     -15.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "34",
+   "net": "PCIE_RX1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -14.85,
+   "probes": [
+    [
+     18.75,
+     -14.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "35",
+   "net": "PCIE_RX1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -14.45,
+   "probes": [
+    [
+     18.75,
+     -14.45
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "36",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -14.05,
+   "probes": [
+    [
+     18.75,
+     -14.05
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "37",
+   "net": "PT1_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -13.65,
+   "probes": [
+    [
+     18.75,
+     -13.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "38",
+   "net": "PT1_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -13.25,
+   "probes": [
+    [
+     18.75,
+     -13.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "39",
+   "net": "REXT",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -12.85,
+   "probes": [
+    [
+     18.75,
+     -12.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "40",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -12.45,
+   "probes": [
+    [
+     18.75,
+     -12.45
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "41",
+   "net": "PCIE_RX0_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -12.05,
+   "probes": [
+    [
+     18.75,
+     -12.05
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "42",
+   "net": "PCIE_RX0_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -11.65,
+   "probes": [
+    [
+     18.75,
+     -11.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "43",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -11.25,
+   "probes": [
+    [
+     18.75,
+     -11.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "44",
+   "net": "PT0_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -10.85,
+   "probes": [
+    [
+     18.75,
+     -10.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "45",
+   "net": "PT0_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -10.45,
+   "probes": [
+    [
+     18.75,
+     -10.45
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "46",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -10.05,
+   "probes": [
+    [
+     18.75,
+     -10.05
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "47",
+   "net": "REFCLK_N",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -9.65,
+   "probes": [
+    [
+     18.75,
+     -9.65
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "48",
+   "net": "REFCLK_P",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 18.75,
+   "y": -9.25,
+   "probes": [
+    [
+     18.75,
+     -9.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "49",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 17.85,
+   "y": -8.35,
+   "probes": [
+    [
+     17.85,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "50",
+   "net": "XI",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 17.45,
+   "y": -8.35,
+   "probes": [
+    [
+     17.45,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "51",
+   "net": "XO",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 17.05,
+   "y": -8.35,
+   "probes": [
+    [
+     17.05,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "52",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 16.65,
+   "y": -8.35,
+   "probes": [
+    [
+     16.65,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "53",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 16.25,
+   "y": -8.35,
+   "probes": [
+    [
+     16.25,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "54",
+   "net": "PERST#",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 15.85,
+   "y": -8.35,
+   "probes": [
+    [
+     15.85,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "55",
+   "net": "CLKREQ#",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 15.45,
+   "y": -8.35,
+   "probes": [
+    [
+     15.45,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "56",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 15.05,
+   "y": -8.35,
+   "probes": [
+    [
+     15.05,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "57",
+   "net": "unconnected-(U1-GPIO12-Pad57)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 14.65,
+   "y": -8.35,
+   "probes": [
+    [
+     14.65,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "58",
+   "net": "unconnected-(U1-GPIO11-Pad58)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 14.25,
+   "y": -8.35,
+   "probes": [
+    [
+     14.25,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "59",
+   "net": "unconnected-(U1-GPIO10-Pad59)",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.85,
+   "y": -8.35,
+   "probes": [
+    [
+     13.85,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "60",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.45,
+   "y": -8.35,
+   "probes": [
+    [
+     13.45,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "61",
+   "net": "CC2",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 13.05,
+   "y": -8.35,
+   "probes": [
+    [
+     13.05,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "62",
+   "net": "CC1",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 12.65,
+   "y": -8.35,
+   "probes": [
+    [
+     12.65,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "63",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 12.25,
+   "y": -8.35,
+   "probes": [
+    [
+     12.25,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "64",
+   "net": "CORE_SW",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 11.85,
+   "y": -8.35,
+   "probes": [
+    [
+     11.85,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "65",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L1"
+   ],
+   "x": 14.85,
+   "y": -12.25,
+   "probes": [
+    [
+     14.85,
+     -12.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    4.46,
+    4.46
+   ]
+  },
+  {
+   "ref": "C8",
+   "pin": "1",
+   "net": "UT2_N",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 11.65,
+   "y": -21.9,
+   "probes": [
+    [
+     11.65,
+     -21.9
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C8",
+   "pin": "2",
+   "net": "USB_TX2_N",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 10.69,
+   "y": -21.9,
+   "probes": [
+    [
+     10.69,
+     -21.9
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "R6",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 10.96,
+   "y": -15.0,
+   "probes": [
+    [
+     10.96,
+     -15.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R6",
+   "pin": "2",
+   "net": "RESET#",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 9.94,
+   "y": -15.0,
+   "probes": [
+    [
+     9.94,
+     -15.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R5",
+   "pin": "1",
+   "net": "REXT",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 20.14,
+   "y": -12.6,
+   "probes": [
+    [
+     20.14,
+     -12.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R5",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 21.16,
+   "y": -12.6,
+   "probes": [
+    [
+     21.16,
+     -12.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "C32",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 17.22,
+   "y": -8.35,
+   "probes": [
+    [
+     17.22,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C32",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 18.18,
+   "y": -8.35,
+   "probes": [
+    [
+     18.18,
+     -8.35
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C19",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 10.3,
+   "y": -6.98,
+   "probes": [
+    [
+     10.3,
+     -6.98
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C19",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 10.3,
+   "y": -6.02,
+   "probes": [
+    [
+     10.3,
+     -6.02
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C7",
+   "pin": "1",
+   "net": "UT2_P",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 12.56,
+   "y": -22.85,
+   "probes": [
+    [
+     12.56,
+     -22.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C7",
+   "pin": "2",
+   "net": "USB_TX2_P",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 11.6,
+   "y": -22.85,
+   "probes": [
+    [
+     11.6,
+     -22.85
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C33",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 14.52,
+   "y": -7.0,
+   "probes": [
+    [
+     14.52,
+     -7.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C33",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 15.48,
+   "y": -7.0,
+   "probes": [
+    [
+     15.48,
+     -7.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "U3",
+   "pin": "1",
+   "net": "SPI_CS#",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 3.525,
+   "y": -7.905,
+   "probes": [
+    [
+     3.525,
+     -7.905
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.95,
+    0.6
+   ]
+  },
+  {
+   "ref": "U3",
+   "pin": "2",
+   "net": "SPI_MISO",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 3.525,
+   "y": -6.635,
+   "probes": [
+    [
+     3.525,
+     -6.635
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.95,
+    0.6
+   ]
+  },
+  {
+   "ref": "U3",
+   "pin": "3",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 3.525,
+   "y": -5.365,
+   "probes": [
+    [
+     3.525,
+     -5.365
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.95,
+    0.6
+   ]
+  },
+  {
+   "ref": "U3",
+   "pin": "4",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 3.525,
+   "y": -4.095,
+   "probes": [
+    [
+     3.525,
+     -4.095
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.95,
+    0.6
+   ]
+  },
+  {
+   "ref": "U3",
+   "pin": "5",
+   "net": "SPI_MOSI",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 8.475,
+   "y": -4.095,
+   "probes": [
+    [
+     8.475,
+     -4.095
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.95,
+    0.6
+   ]
+  },
+  {
+   "ref": "U3",
+   "pin": "6",
+   "net": "SPI_CLK",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 8.475,
+   "y": -5.365,
+   "probes": [
+    [
+     8.475,
+     -5.365
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.95,
+    0.6
+   ]
+  },
+  {
+   "ref": "U3",
+   "pin": "7",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 8.475,
+   "y": -6.635,
+   "probes": [
+    [
+     8.475,
+     -6.635
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.95,
+    0.6
+   ]
+  },
+  {
+   "ref": "U3",
+   "pin": "8",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 8.475,
+   "y": -7.905,
+   "probes": [
+    [
+     8.475,
+     -7.905
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.95,
+    0.6
+   ]
+  },
+  {
+   "ref": "C28",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 18.22,
+   "y": -14.9,
+   "probes": [
+    [
+     18.22,
+     -14.9
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C28",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 19.18,
+   "y": -14.9,
+   "probes": [
+    [
+     19.18,
+     -14.9
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "R3",
+   "pin": "1",
+   "net": "CC1",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 3.75,
+   "y": -19.06,
+   "probes": [
+    [
+     3.75,
+     -19.06
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R3",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 3.75,
+   "y": -18.04,
+   "probes": [
+    [
+     3.75,
+     -18.04
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "C22",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 7.78,
+   "y": -9.6,
+   "probes": [
+    [
+     7.78,
+     -9.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C22",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 6.82,
+   "y": -9.6,
+   "probes": [
+    [
+     6.82,
+     -9.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C21",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 13.42,
+   "y": -9.25,
+   "probes": [
+    [
+     13.42,
+     -9.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C21",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 14.38,
+   "y": -9.25,
+   "probes": [
+    [
+     14.38,
+     -9.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C27",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 16.27,
+   "y": -13.6,
+   "probes": [
+    [
+     16.27,
+     -13.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C27",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 17.23,
+   "y": -13.6,
+   "probes": [
+    [
+     17.23,
+     -13.6
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C29",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 18.02,
+   "y": -11.95,
+   "probes": [
+    [
+     18.02,
+     -11.95
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C29",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 18.98,
+   "y": -11.95,
+   "probes": [
+    [
+     18.98,
+     -11.95
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "R4",
+   "pin": "1",
+   "net": "CC2",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 3.45,
+   "y": -23.49,
+   "probes": [
+    [
+     3.45,
+     -23.49
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "R4",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 3.45,
+   "y": -24.51,
+   "probes": [
+    [
+     3.45,
+     -24.51
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.54,
+    0.64
+   ]
+  },
+  {
+   "ref": "C30",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 18.02,
+   "y": -10.75,
+   "probes": [
+    [
+     18.02,
+     -10.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C30",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 18.98,
+   "y": -10.75,
+   "probes": [
+    [
+     18.98,
+     -10.75
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C34",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 13.42,
+   "y": -8.15,
+   "probes": [
+    [
+     13.42,
+     -8.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C34",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 14.38,
+   "y": -8.15,
+   "probes": [
+    [
+     14.38,
+     -8.15
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C36",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 31.849999,
+   "y": -21.5,
+   "probes": [
+    [
+     31.849999,
+     -21.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    1.45
+   ]
+  },
+  {
+   "ref": "C36",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 33.749999,
+   "y": -21.5,
+   "probes": [
+    [
+     33.749999,
+     -21.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    1.45
+   ]
+  },
+  {
+   "ref": "C35",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 31.849999,
+   "y": -6.0,
+   "probes": [
+    [
+     31.849999,
+     -6.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    1.45
+   ]
+  },
+  {
+   "ref": "C35",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 33.749999,
+   "y": -6.0,
+   "probes": [
+    [
+     33.749999,
+     -6.0
+    ]
+   ],
+   "drill": null,
+   "size": [
+    1.0,
+    1.45
+   ]
+  },
+  {
+   "ref": "C16",
+   "pin": "1",
+   "net": "RESET#",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 8.325,
+   "y": -14.25,
+   "probes": [
+    [
+     8.325,
+     -14.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.9,
+    0.95
+   ]
+  },
+  {
+   "ref": "C16",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 6.775,
+   "y": -14.25,
+   "probes": [
+    [
+     6.775,
+     -14.25
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.9,
+    0.95
+   ]
+  },
+  {
+   "ref": "C23",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 13.42,
+   "y": -10.4,
+   "probes": [
+    [
+     13.42,
+     -10.4
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C23",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 14.38,
+   "y": -10.4,
+   "probes": [
+    [
+     14.38,
+     -10.4
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C31",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 18.02,
+   "y": -9.55,
+   "probes": [
+    [
+     18.02,
+     -9.55
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C31",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 18.98,
+   "y": -9.55,
+   "probes": [
+    [
+     18.98,
+     -9.55
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C26",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 13.82,
+   "y": -13.7,
+   "probes": [
+    [
+     13.82,
+     -13.7
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C26",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 14.78,
+   "y": -13.7,
+   "probes": [
+    [
+     14.78,
+     -13.7
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C24",
+   "pin": "1",
+   "net": "+3V3",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 9.63,
+   "y": -12.5,
+   "probes": [
+    [
+     9.63,
+     -12.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C24",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 8.67,
+   "y": -12.5,
+   "probes": [
+    [
+     8.67,
+     -12.5
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C25",
+   "pin": "1",
+   "net": "+1V0",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 13.42,
+   "y": -11.55,
+   "probes": [
+    [
+     13.42,
+     -11.55
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  },
+  {
+   "ref": "C25",
+   "pin": "2",
+   "net": "GND",
+   "kind": "smd",
+   "layers": [
+    "L4"
+   ],
+   "x": 14.38,
+   "y": -11.55,
+   "probes": [
+    [
+     14.38,
+     -11.55
+    ]
+   ],
+   "drill": null,
+   "size": [
+    0.56,
+    0.62
+   ]
+  }
+ ],
+ "components": [
+  {
+   "ref": "C9",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C1",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "R9",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "L2",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C13",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "R2",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "U2",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 6
+  },
+  {
+   "ref": "C11",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C4",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "J2",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 71
+  },
+  {
+   "ref": "R8",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C3",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "Y1",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 4
+  },
+  {
+   "ref": "C6",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C18",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C17",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C38",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "R1",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C12",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "J1",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 28
+  },
+  {
+   "ref": "C37",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "H1",
+   "side": "top",
+   "exclude_from_bom": true,
+   "exclude_from_pos": true,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 1
+  },
+  {
+   "ref": "C15",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C5",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C14",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "R7",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C2",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C20",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "L1",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C10",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "U1",
+   "side": "top",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 74
+  },
+  {
+   "ref": "C8",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "R6",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "R5",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C32",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C19",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C7",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C33",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "U3",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 8
+  },
+  {
+   "ref": "C28",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "R3",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C22",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C21",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C27",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C29",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "R4",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C30",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C34",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C36",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C35",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C16",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C23",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C31",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C26",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C24",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  },
+  {
+   "ref": "C25",
+   "side": "bottom",
+   "exclude_from_bom": false,
+   "exclude_from_pos": false,
+   "board_only": false,
+   "dnp": false,
+   "n_pads": 2
+  }
+ ],
+ "design_counts": {
+  "vias": 201,
+  "via_sizes": {
+   "0.2/0.45": 132,
+   "0.2/0.4": 11,
+   "0.25/0.5": 28,
+   "0.25/0.55": 27,
+   "0.22/0.48": 3
+  }
+ },
+ "net_ties": [],
+ "design_vias": [
+  {
+   "x": 8.45,
+   "y": -15.55,
+   "drill": 0.2,
+   "net": "VBUS"
+  },
+  {
+   "x": 4.6,
+   "y": -15.05,
+   "drill": 0.2,
+   "net": "VBUS"
+  },
+  {
+   "x": 6.89,
+   "y": -20.35,
+   "drill": 0.2,
+   "net": "VBUS"
+  },
+  {
+   "x": 7.85,
+   "y": -10.25,
+   "drill": 0.2,
+   "net": "VBUS"
+  },
+  {
+   "x": 8.359999,
+   "y": -20.26,
+   "drill": 0.2,
+   "net": "VBUS"
+  },
+  {
+   "x": 4.45,
+   "y": -12.6,
+   "drill": 0.25,
+   "net": "VBUS"
+  },
+  {
+   "x": 8.42,
+   "y": -22.78,
+   "drill": 0.25,
+   "net": "VBUS"
+  },
+  {
+   "x": 4.45,
+   "y": -13.65,
+   "drill": 0.25,
+   "net": "VBUS"
+  },
+  {
+   "x": 2.83,
+   "y": -12.6,
+   "drill": 0.25,
+   "net": "VBUS"
+  },
+  {
+   "x": 2.83,
+   "y": -13.65,
+   "drill": 0.25,
+   "net": "VBUS"
+  },
+  {
+   "x": 7.95,
+   "y": -10.85,
+   "drill": 0.2,
+   "net": "VBUS"
+  },
+  {
+   "x": 7.25,
+   "y": -12.45,
+   "drill": 0.2,
+   "net": "VBUS"
+  },
+  {
+   "x": 6.89,
+   "y": -22.85,
+   "drill": 0.2,
+   "net": "VBUS"
+  },
+  {
+   "x": 15.15,
+   "y": -5.35,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 14.95,
+   "y": -9.1,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 40.0,
+   "y": -21.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 96.0,
+   "y": -21.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 68.0,
+   "y": -27.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -4.75,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 96.0,
+   "y": -7.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 34.5,
+   "y": -21.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 6.15,
+   "y": -15.65,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 6.85,
+   "y": -24.8,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 40.0,
+   "y": -27.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 29.0,
+   "y": -26.45,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 13.45,
+   "y": -7.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 14.0,
+   "y": -1.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 9.9,
+   "y": -25.1,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 9.9,
+   "y": -5.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 5.68,
+   "y": -9.62,
+   "drill": 0.22,
+   "net": "GND"
+  },
+  {
+   "x": 68.0,
+   "y": -7.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 107.0,
+   "y": -21.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 35.0,
+   "y": -2.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 3.55,
+   "y": -3.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -9.25,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 16.149999,
+   "y": -14.75,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 19.95,
+   "y": -8.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 7.8,
+   "y": -12.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 22.0,
+   "y": -20.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 34.5,
+   "y": -6.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -18.25,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 19.0,
+   "y": -19.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 8.15,
+   "y": -24.8,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 16.8,
+   "y": -3.1,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 107.0,
+   "y": -7.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 1.0,
+   "y": -11.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 68.0,
+   "y": -1.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 9.65,
+   "y": -2.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 8.7,
+   "y": -17.45,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 15.4,
+   "y": -2.4,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 54.0,
+   "y": -21.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 6.8,
+   "y": -15.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 15.0,
+   "y": -26.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -15.25,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 11.0,
+   "y": -1.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 12.6,
+   "y": -7.6,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 17.9,
+   "y": -6.8,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 19.0,
+   "y": -6.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 13.65,
+   "y": -5.15,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -10.75,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 16.1,
+   "y": -9.75,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 54.0,
+   "y": -27.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -12.25,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 40.0,
+   "y": -7.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 9.05,
+   "y": -13.45,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 7.5,
+   "y": -14.55,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 82.0,
+   "y": -1.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 10.4,
+   "y": -18.55,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 24.995,
+   "y": -22.75,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 24.995,
+   "y": -5.25,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 82.0,
+   "y": -7.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 17.8,
+   "y": -13.55,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -21.25,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 20.5,
+   "y": -8.4,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 5.55,
+   "y": -17.7,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 82.0,
+   "y": -27.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 36.0,
+   "y": -11.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 19.3,
+   "y": -15.65,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 14.85,
+   "y": -14.75,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 26.0,
+   "y": -1.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 107.0,
+   "y": -1.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 19.0,
+   "y": -23.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 54.0,
+   "y": -1.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 96.0,
+   "y": -27.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 68.0,
+   "y": -21.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 21.05,
+   "y": -8.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 22.2,
+   "y": -13.7,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 20.0,
+   "y": -2.4,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 40.0,
+   "y": -1.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 107.0,
+   "y": -27.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 4.8,
+   "y": -9.02,
+   "drill": 0.22,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -23.25,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -5.75,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 19.35,
+   "y": -8.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 10.0,
+   "y": -26.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 22.0,
+   "y": -26.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 21.0,
+   "y": -2.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 6.2,
+   "y": -9.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 3.75,
+   "y": -17.5,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 20.75,
+   "y": -7.9,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 15.36,
+   "y": -18.57,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -13.75,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 4.2,
+   "y": -26.8,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 82.0,
+   "y": -21.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 17.35,
+   "y": -17.92,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 17.35,
+   "y": -11.55,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -16.75,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 36.0,
+   "y": -17.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 96.0,
+   "y": -1.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 54.0,
+   "y": -7.0,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 24.475,
+   "y": -19.75,
+   "drill": 0.25,
+   "net": "GND"
+  },
+  {
+   "x": 3.55,
+   "y": -25.45,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 6.35,
+   "y": -13.38,
+   "drill": 0.22,
+   "net": "GND"
+  },
+  {
+   "x": 7.4,
+   "y": -7.25,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 9.6,
+   "y": -13.55,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 35.0,
+   "y": -26.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 4.8,
+   "y": -2.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 1.0,
+   "y": -15.0,
+   "drill": 0.2,
+   "net": "GND"
+  },
+  {
+   "x": 14.8,
+   "y": -4.4,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 29.525,
+   "y": -19.5,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 18.75,
+   "y": -16.399999,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 9.1,
+   "y": -10.5,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 32.6,
+   "y": -21.5,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 15.8,
+   "y": -4.9,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 2.25,
+   "y": -3.63,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 29.095,
+   "y": -5.5,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 10.95,
+   "y": -16.45,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 1.6,
+   "y": -3.63,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 15.25,
+   "y": -4.8,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 9.35,
+   "y": -11.0,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 9.05,
+   "y": -7.35,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 10.3,
+   "y": -7.55,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 10.15,
+   "y": -13.45,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 29.095,
+   "y": -20.0,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 29.095,
+   "y": -23.0,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 6.7,
+   "y": -2.0,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 8.5,
+   "y": -7.2,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 32.6,
+   "y": -6.0,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 29.525,
+   "y": -5.0,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 29.525,
+   "y": -20.5,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 20.95,
+   "y": -5.4,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 29.525,
+   "y": -6.0,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 3.55,
+   "y": -5.95,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 29.095,
+   "y": -19.0,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 18.2,
+   "y": -16.5,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 0.9,
+   "y": -3.63,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 10.12,
+   "y": -11.48,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 29.525,
+   "y": -22.5,
+   "drill": 0.25,
+   "net": "+3V3"
+  },
+  {
+   "x": 14.7,
+   "y": -4.95,
+   "drill": 0.2,
+   "net": "+3V3"
+  },
+  {
+   "x": 15.45,
+   "y": -7.7,
+   "drill": 0.2,
+   "net": "CLKREQ#"
+  },
+  {
+   "x": 20.2,
+   "y": -7.7,
+   "drill": 0.2,
+   "net": "CLKREQ#"
+  },
+  {
+   "x": 11.0,
+   "y": -7.55,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 18.8,
+   "y": -8.35,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 17.35,
+   "y": -14.7,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 18.05,
+   "y": -10.15,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 15.6,
+   "y": -14.85,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 18.05,
+   "y": -11.35,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 15.0,
+   "y": -9.65,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 18.1,
+   "y": -14.05,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 17.45,
+   "y": -9.8,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 17.45,
+   "y": -10.4,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 15.55,
+   "y": -9.55,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 13.05,
+   "y": -15.5,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 17.45,
+   "y": -11.0,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 11.65,
+   "y": -9.65,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 17.5,
+   "y": -12.4,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 17.6,
+   "y": -15.4,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 18.75,
+   "y": -15.6,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 16.95,
+   "y": -9.55,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 15.05,
+   "y": -15.5,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 12.65,
+   "y": -6.7,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 13.8,
+   "y": -7.05,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 17.05,
+   "y": -15.5,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 13.1,
+   "y": -7.05,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 16.1,
+   "y": -7.25,
+   "drill": 0.2,
+   "net": "+1V0"
+  },
+  {
+   "x": 10.25,
+   "y": -12.7,
+   "drill": 0.2,
+   "net": "BUS_SENSE"
+  },
+  {
+   "x": 9.5,
+   "y": -14.35,
+   "drill": 0.2,
+   "net": "BUS_SENSE"
+  },
+  {
+   "x": 12.6,
+   "y": -9.15,
+   "drill": 0.2,
+   "net": "CC1"
+  },
+  {
+   "x": 15.15,
+   "y": -19.85,
+   "drill": 0.2,
+   "net": "CC1"
+  },
+  {
+   "x": 11.65,
+   "y": -16.95,
+   "drill": 0.2,
+   "net": "USB_D+"
+  },
+  {
+   "x": 6.89,
+   "y": -21.85,
+   "drill": 0.2,
+   "net": "USB_D+"
+  },
+  {
+   "x": 7.5,
+   "y": -21.5,
+   "drill": 0.2,
+   "net": "USB_D+"
+  },
+  {
+   "x": 8.25,
+   "y": -18.65,
+   "drill": 0.2,
+   "net": "USB_D-"
+  },
+  {
+   "x": 6.89,
+   "y": -21.35,
+   "drill": 0.2,
+   "net": "USB_D-"
+  },
+  {
+   "x": 8.1,
+   "y": -22.1,
+   "drill": 0.2,
+   "net": "USB_D-"
+  },
+  {
+   "x": 6.89,
+   "y": -23.95,
+   "drill": 0.2,
+   "net": "USB_TX2_P"
+  },
+  {
+   "x": 6.89,
+   "y": -23.35,
+   "drill": 0.2,
+   "net": "USB_TX2_N"
+  },
+  {
+   "x": 12.15,
+   "y": -12.95,
+   "drill": 0.2,
+   "net": "CC2"
+  },
+  {
+   "x": 6.89,
+   "y": -22.35,
+   "drill": 0.2,
+   "net": "CC2"
+  },
+  {
+   "x": 15.78,
+   "y": -17.48,
+   "drill": 0.2,
+   "net": "USB_RX1_N"
+  },
+  {
+   "x": 6.89,
+   "y": -19.85,
+   "drill": 0.2,
+   "net": "USB_RX1_N"
+  },
+  {
+   "x": 6.89,
+   "y": -19.25,
+   "drill": 0.2,
+   "net": "USB_RX1_P"
+  },
+  {
+   "x": 15.35,
+   "y": -16.99,
+   "drill": 0.2,
+   "net": "USB_RX1_P"
+  },
+  {
+   "x": 10.1,
+   "y": -10.05,
+   "drill": 0.2,
+   "net": "SPI_MISO"
+  },
+  {
+   "x": 11.7,
+   "y": -10.45,
+   "drill": 0.2,
+   "net": "SPI_CLK"
+  },
+  {
+   "x": 10.12,
+   "y": -10.85,
+   "drill": 0.2,
+   "net": "SPI_MOSI"
+  },
+  {
+   "x": 11.72,
+   "y": -11.65,
+   "drill": 0.2,
+   "net": "SPI_CS#"
+  },
+  {
+   "x": 10.1,
+   "y": -14.4,
+   "drill": 0.2,
+   "net": "RESET#"
+  },
+  {
+   "x": 14.2,
+   "y": -18.05,
+   "drill": 0.2,
+   "net": "UT2_N"
+  },
+  {
+   "x": 14.8,
+   "y": -18.05,
+   "drill": 0.2,
+   "net": "UT2_P"
+  },
+  {
+   "x": 18.1,
+   "y": -12.85,
+   "drill": 0.2,
+   "net": "REXT"
+  }
+ ],
+ "design_vias_note": "used only by seed_faults.py to pick which hole to remove; the checker never reads it",
+ "pads_skipped_no_copper_layer": 9
+}

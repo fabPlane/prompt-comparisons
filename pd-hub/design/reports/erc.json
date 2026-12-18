@@ -1,0 +1,235 @@
+{
+  "violations": [],
+  "counts": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "raw": {
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T14:15:59",
+    "ignored_checks": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ],
+    "included_severities": [
+      "error",
+      "warning",
+      "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "sheets": [
+      {
+        "path": "/",
+        "uuid_path": "/3d701eb0-e911-5156-8c33-5f213a5c017b",
+        "violations": []
+      }
+    ],
+    "source": "board.kicad_sch"
+  },
+  "projectDependencies": {
+    "revision": "122e30cdb46867a342d2906bdea1d038231dafe0a3df1e54929e9aa113ccc956",
+    "files": [
+      {
+        "path": "board.kicad_dru",
+        "sha256": null
+      },
+      {
+        "path": "board.kicad_pro",
+        "sha256": "4883bf4ba9c0bed5452fdcb76b3f623ae6f9ee6377ce709ebd2c48033669de23"
+      },
+      {
+        "path": "board.kicad_sch",
+        "sha256": "ca12b90b4d7cc34cb2ad95ab2b1a13de7b637e8baa60b8a4789a7d101251df7e"
+      },
+      {
+        "path": "fp-lib-table",
+        "sha256": "bb18d76a0023a32411cebe368477709e57b51507a6a9b58d2815d06341bdacde"
+      },
+      {
+        "path": "Hub.kicad_sym",
+        "sha256": "c4b522edeb7833a7f33efbf9679ed5ffe2e3be8a277866b83f77e28fe87856cb"
+      },
+      {
+        "path": "Hub.pretty/BarrelJack_CUI_PJ-063AH_Horizontal.kicad_mod",
+        "sha256": "de9d0af07fa3d31517866756aee3ec571617c0a18e85a742460231d8723b52aa"
+      },
+      {
+        "path": "Hub.pretty/RKS20.kicad_mod",
+        "sha256": "c8ef63b30e515d1cf0e18cc3eb5e680f8fa43c1d5d462585dc97a0b85053c39d"
+      },
+      {
+        "path": "Hub.pretty/RYQ21.kicad_mod",
+        "sha256": "fc09d3978da512fb616e3b21a75d20eab4eb5f2d006876f59318f38666f45672"
+      },
+      {
+        "path": "Hub.pretty/SD_Hirose_DM1AA_SF_PEJ82.kicad_mod",
+        "sha256": "2ae0c099aebb24e7d76b9ccf90af90380b7b3f6625dd64ec7e74cbc7cf38e25f"
+      },
+      {
+        "path": "Hub.pretty/TCPP02.kicad_mod",
+        "sha256": "b991b9e72baeb006e1cea43add96a92df45acf61abcb3d032728782c33a2a869"
+      },
+      {
+        "path": "sym-lib-table",
+        "sha256": "9581e959d74329f1de1a5d90299cb83dabd674fd84e694ae6605ed9966c68597"
+      }
+    ],
+    "unresolved": [],
+    "external": [
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step:step",
+        "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step:step",
+        "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step:step",
+        "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step:step",
+        "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step:step",
+        "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Connector_BarrelJack.3dshapes/BarrelJack_CUI_PJ-063AH_Horizontal.step:step",
+        "sha256": "b7ce6d1a3c3c351ebf2fe143053b8de575da2270a7d3a1b5d08eec4caad5d4df"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Connector_Card.3dshapes/SD_Hirose_DM1AA_SF_PEJ82.step:step",
+        "sha256": null
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_1.27mm.3dshapes/PinHeader_2x05_P1.27mm_Vertical.step:step",
+        "sha256": "b5cabcd3e700ee74a3d8f64c687e718a0bc892653ead74bc00e8d4f534ffa575"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Amphenol_12401610E4-2A.step:step",
+        "sha256": "0fff21d93e9849e225695fc34dc559359fefeed80c8046e55eecc9f011ec2d87"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB3_A_Molex_48393-001.step:step",
+        "sha256": null
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step:step",
+        "sha256": "d2a89df82ee5f0f56ef23ee59c8161b8d4e92af2b21959d72778316dde3f9f22"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMB.step:step",
+        "sha256": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-882.step:step",
+        "sha256": "b109a9e50feebcf8bae5a230cf805dc06e2eb2b9d976f1922b195c16710c5415"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step:step",
+        "sha256": "5e6dcbe286696143d35a8ea37d91eef4b54ff3d1bd7c2c2b4dedda83d3f8e203"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_7.3x7.3_H3.5.step:step",
+        "sha256": null
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step:step",
+        "sha256": "98343205ec260ec165026ba2d44329a23096779ac36c553ea84aa7b370242e6d"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm.step:step",
+        "sha256": "f2b38b0b4bf967c77e683e8d4599608b9f0503055ec535b93c4ebb5d0163e916"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP5.6x5.6mm.step:step",
+        "sha256": "a7e1b68d7c240016a0c468e633f7967f445758a90dea110c3eff24882158aaa8"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RNH0030A_WQFN-30-1EP_2.5x4.5mm_P0.4mm_EP1.2x3.2mm.step:step",
+        "sha256": null
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step:step",
+        "sha256": "9dea352d93177c2904afd7d7b68ea8855ce1ab691f69f8b3e13655600514b6bf"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step:step",
+        "sha256": "07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_SON.3dshapes/VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm.step:step",
+        "sha256": "85804ba94b0730ed3d056007f77b4e0d612870916a4c6134f9b44fb798c4b30a"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_SON.3dshapes/WSON-12-1EP_3x3mm_P0.5mm_EP1.5x2.5mm.step:step",
+        "sha256": null
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step:step",
+        "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step:step",
+        "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step:step",
+        "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc"
+      }
+    ]
+  },
+  "measurement": {
+    "evidenceLevel": "measured",
+    "source": "packaged-kicad-cli",
+    "scope": "complete saved hierarchy",
+    "applicability": true,
+    "checkedRevision": "7e0e49b12e9392be64d5c7b7f18ecb9c8b2625198fdefeddf64089eff57d2614",
+    "currentRevision": "7e0e49b12e9392be64d5c7b7f18ecb9c8b2625198fdefeddf64089eff57d2614",
+    "revisionStable": true,
+    "capturedAt": "2026-12-18T07:16:01.405Z",
+    "kicadCli": {
+      "path": "kicad-cli",
+      "version": "10.99.0"
+    },
+    "hierarchy": {
+      "rootFile": "board.kicad_sch",
+      "counts": {
+        "components": 290,
+        "nets": 284,
+        "sheets": 1
+      },
+      "referencedSheetCount": 1,
+      "complete": true,
+      "referencedFiles": [
+        "board.kicad_sch"
+      ],
+      "orphanFiles": [],
+      "sheets": [
+        {
+          "hierarchyPath": "/",
+          "nativePath": "board.kicad_sch",
+          "identity": "3d701eb0-e911-5156-8c33-5f213a5c017b"
+        }
+      ]
+    }
+  }
+}

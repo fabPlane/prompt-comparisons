@@ -1,0 +1,50 @@
+DRC (board.kicad_pcb, severity=all, zones refilled, parity=checked): 0 errors, 0 warnings, 0 unconnected, 0 parity. Report: reports/drc.json
+Drill screen: partial (204 holes, 4 skipped items). Nominal centered round through drills and simple lands only. This drill screen excludes slots, copper clearances, return paths and exported CAM.
+Electrical screen: 14 candidate pairs, 3 candidate rails, 24 IC supply pads. Candidate pairs by name, straight segments per net only (series parts split paths). IC-to-grounded-cap pad distance is a proximity proxy. Full-current IPC-2221 width at 20 C rise ignores parallel copper, zones and branch currents. No impedance, thermal or load qualification.
+  PT1_P/PT1_N: Δ 0.2948 mm
+  PT0_P/PT0_N: Δ 0.2547 mm
+  USB_TX1_P/USB_TX1_N: Δ 0.2511 mm
+  U1.16 VBUS: C37 4.32 mm
+  U3.3 +3V3: C12 4.10 mm
+  U1.33 +1V0: C27 2.98 mm
+  +3V3 3 A: F.Cu min 0.18 mm, full-current estimate 0.898 mm, B.Cu min 0.2 mm, full-current estimate 0.898 mm
+  VBUS 3 A: F.Cu min 0.18 mm, full-current estimate 0.898 mm
+CAM screen: 0 open nets, 0 shorted groups, 0 missing probes. Geometric contact before drill subtraction. Gerber XY mm (Y up). Hole gaps within 1 mm. Adjacent copper sampled every ≤0.05 mm on outer pair segments; via escapes can produce gaps.
+  Check reference under USB_D-: 2.53 mm over VBUS on L3, near 6.500,-20.225
+  Check reference under USB_D+: 1.63 mm over VBUS on L3, near 6.200,-20.198
+  Check reference under USB_D+: 1.02 mm over gap on L3, near 7.075,-21.750
+  Check reference under USB_D-: 0.86 mm over gap on L3, near 6.500,-20.025
+  Check reference under USB_D-: 0.63 mm over gap on L2, near 6.565,-21.350
+Intent board.intent.json: 0 outside or unchecked, 7 manual. Straight track minima and per-net length differences only. Missing tracks, impedance and datasheet requirements need independent review.
+  Manual: 110 x 28 mm / JLC04161H-7628 / M.2 2280 PCIe x2 / USB 10 Gb/s / 3 A total at 3.3 V (User brief)
+  Manual: Check TX paths end to end across C1-C8. Verify power sequence and firmware on physical prototype. (JMicron PDS-17001 rev 2.1)
+  Manual: PCIE_RX0_P/PCIE_RX0_N impedance 85 Ω
+Since previous PCB check (b1fd902d76ba): 0 new, 0 repeated, 0 no longer reported.
+Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.
+[PIN match] U1.1: reaches VBUS
+[PIN match] U1.2: reaches +1V0
+[PIN match] U1.6: reaches +3V3
+[PIN match] U1.39: reaches REXT
+[PIN match] U1.60: reaches GND
+[PIN match] U1.64: reaches CORE_SW
+[PIN match] U1.65: reaches GND
+[PIN match] U2.1: reaches GND
+[PIN match] U2.2: reaches SW
+[PIN match] U2.3: reaches VBUS
+[PIN match] U2.4: reaches FB
+[PIN match] U2.5: reaches VBUS
+[PIN match] U2.6: reaches BOOT
+[PIN match] J1.A2: reaches USB_TX1_P
+[PIN match] J1.A11: reaches USB_RX2_P
+[PIN match] J1.B2: reaches USB_TX2_P
+[PIN match] J1.B11: reaches USB_RX1_P
+[PIN match] J2.49: reaches PCIE_TX0_P
+[PIN match] J2.43: reaches PCIE_RX0_P
+[PIN match] J2.37: reaches PCIE_TX1_P
+[PIN match] J2.31: reaches PCIE_RX1_P
+[PIN match] J2.55: reaches REFCLK_P
+[PIN match] J2.50: reaches PERST#
+[PIN match] J2.52: reaches CLKREQ#
+[PIN match] J1.A5: reaches GND; CC1 — R3 (5.1k) → GND
+[PIN match] J1.B5: reaches GND; CC2 — R4 (5.1k) → GND
+Complete saved-hierarchy ERC measured by packaged kicad-cli 10.99.0 for aggregate revision 506f633ee3e8f27f85a8cf52f27ad1428ecee689cfd3f050ac2563a71338c07c across 1 referenced sheet(s): 0 errors, 0 warnings

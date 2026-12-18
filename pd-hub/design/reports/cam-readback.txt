@@ -1,0 +1,169 @@
+{
+  "aperture_count": 30,
+  "bounding_box": {
+    "height": 78.88001000000001,
+    "origin_x": 100.9,
+    "origin_y": 50.559990000000006,
+    "width": 97.55001000000001
+  },
+  "filename": "board-B_Cu.gbr",
+  "item_count": 3782,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 14,
+  "bounding_box": {
+    "height": 78.88001000000001,
+    "origin_x": 101.30000000000001,
+    "origin_y": 50.559990000000006,
+    "width": 96.30001000000001
+  },
+  "filename": "board-B_Mask.gbr",
+  "item_count": 261,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 0,
+  "bounding_box": {
+    "height": 61.600010000000005,
+    "origin_x": 101.30000000000001,
+    "origin_y": 59.19999000000001,
+    "width": 95.80001000000001
+  },
+  "filename": "board-B_Paste.gbr",
+  "item_count": 196,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 1,
+  "bounding_box": {
+    "height": 62.030010000000004,
+    "origin_x": 101.23,
+    "origin_y": 58.82999,
+    "width": 95.94001
+  },
+  "filename": "board-B_Silkscreen.gbr",
+  "item_count": 238,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 1,
+  "bounding_box": {
+    "height": 80.08001,
+    "origin_x": 99.96000000000001,
+    "origin_y": 49.959990000000005,
+    "width": 100.08001
+  },
+  "filename": "board-Edge_Cuts.gbr",
+  "item_count": 4,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 50,
+  "bounding_box": {
+    "height": 78.88001000000001,
+    "origin_x": 100.82000000000001,
+    "origin_y": 50.559990000000006,
+    "width": 98.58000000000001
+  },
+  "filename": "board-F_Cu.gbr",
+  "item_count": 5608,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 30,
+  "bounding_box": {
+    "height": 78.88001000000001,
+    "origin_x": 100.82000000000001,
+    "origin_y": 50.559990000000006,
+    "width": 98.05501000000001
+  },
+  "filename": "board-F_Mask.gbr",
+  "item_count": 911,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 12,
+  "bounding_box": {
+    "height": 73.75001,
+    "origin_x": 100.82000000000001,
+    "origin_y": 52.724990000000005,
+    "width": 98.05501000000001
+  },
+  "filename": "board-F_Paste.gbr",
+  "item_count": 903,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 5,
+  "bounding_box": {
+    "height": 76.90481000000001,
+    "origin_x": 101.38636000000001,
+    "origin_y": 51.111940000000004,
+    "width": 97.58365
+  },
+  "filename": "board-F_Silkscreen.gbr",
+  "item_count": 1192,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 10,
+  "bounding_box": {
+    "height": 78.99901000000001,
+    "origin_x": 100.5005,
+    "origin_y": 50.500490000000006,
+    "width": 98.99901000000001
+  },
+  "filename": "board-In1_Cu.gbr",
+  "item_count": 875,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 26,
+  "bounding_box": {
+    "height": 78.99901000000001,
+    "origin_x": 100.5005,
+    "origin_y": 50.500490000000006,
+    "width": 98.99901000000001
+  },
+  "filename": "board-In2_Cu.gbr",
+  "item_count": 998,
+  "type": "Gerber",
+  "units": "mm"
+}
+{
+  "aperture_count": 4,
+  "bounding_box": {
+    "height": 76.60001000000001,
+    "origin_x": 102.4,
+    "origin_y": 50.999990000000004,
+    "width": 95.20001
+  },
+  "filename": "board-NPTH.drl",
+  "item_count": 13,
+  "type": "Excellon Drill",
+  "units": "mm"
+}
+{
+  "aperture_count": 6,
+  "bounding_box": {
+    "height": 78.58001,
+    "origin_x": 101.00000000000001,
+    "origin_y": 50.709990000000005,
+    "width": 97.10001000000001
+  },
+  "filename": "board-PTH.drl",
+  "item_count": 874,
+  "type": "Excellon Drill",
+  "units": "mm"
+}

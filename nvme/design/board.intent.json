@@ -1,0 +1,13 @@
+{
+ "source":"User brief, TI TPS563201 and JMicron PDS-17001 rev 2.1",
+ "drillProfile":"jlcpcb-multilayer-1oz",
+ "railAmps":{"+3V3":3,"VBUS":3},
+ "pairs":[
+ {"p":"PCIE_RX0_P","n":"PCIE_RX0_N","maxSkewMm":0.2,"impedanceOhms":85},
+ {"p":"PCIE_RX1_P","n":"PCIE_RX1_N","maxSkewMm":0.2,"impedanceOhms":85},
+ {"p":"REFCLK_P","n":"REFCLK_N","maxSkewMm":0.2,"impedanceOhms":100},
+ {"p":"USB_RX1_P","n":"USB_RX1_N","maxSkewMm":0.2,"impedanceOhms":90},
+ {"p":"USB_RX2_P","n":"USB_RX2_N","maxSkewMm":0.2,"impedanceOhms":90}
+ ],
+ "requirements":[{"source":"User brief","requirement":"110 x 28 mm / JLC04161H-7628 / M.2 2280 PCIe x2 / USB 10 Gb/s / 3 A total at 3.3 V"},{"source":"JMicron PDS-17001 rev 2.1","requirement":"Check TX paths end to end across C1-C8. Verify power sequence and firmware on physical prototype."}]
+}

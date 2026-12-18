@@ -1,0 +1,1672 @@
+{
+  "electrical": {
+    "scope": "Candidate pairs by name, straight segments per net only (series parts split paths). IC-to-grounded-cap pad distance is a proximity proxy. Full-current IPC-2221 width at 20 C rise ignores parallel copper, zones and branch currents. No impedance, thermal or load qualification.",
+    "omittedArcs": 0,
+    "pairs": [
+      {
+        "positive": {
+          "net": "PT1_P",
+          "mm": 1.7794694837519027,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "PT1_N",
+          "mm": 2.074250754331101,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.2947812705791981,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "PT0_P",
+          "mm": 1.6742956348249527,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "PT0_N",
+          "mm": 1.9289907813498768,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.2546951465249241,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "USB_TX1_P",
+          "mm": 6.317788636235176,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "USB_TX1_N",
+          "mm": 6.568893936688451,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.2511053004532755,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "UT1_P",
+          "mm": 1.8927929132427628,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "UT1_N",
+          "mm": 1.6649757468305832,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.22781716641217953,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "PCIE_TX0_P",
+          "mm": 2.057266141020778,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "PCIE_TX0_N",
+          "mm": 1.902793080379459,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.15447306064131894,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "PCIE_TX1_P",
+          "mm": 2.057266141020778,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "PCIE_TX1_N",
+          "mm": 1.902793080379459,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.15447306064131894,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "UT2_P",
+          "mm": 7.733333648994675,
+          "vias": 1,
+          "layers": [
+            "B.Cu",
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "UT2_N",
+          "mm": 7.634683857782235,
+          "vias": 1,
+          "layers": [
+            "B.Cu",
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.09864979121243955,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "USB_TX2_P",
+          "mm": 5.890151199945278,
+          "vias": 1,
+          "layers": [
+            "B.Cu",
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "USB_TX2_N",
+          "mm": 5.984751801064713,
+          "vias": 1,
+          "layers": [
+            "B.Cu",
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.0946006011194358,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "USB_RX1_P",
+          "mm": 12.604060384464686,
+          "vias": 2,
+          "layers": [
+            "B.Cu",
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "USB_RX1_N",
+          "mm": 12.539786398419182,
+          "vias": 2,
+          "layers": [
+            "B.Cu",
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.06427398604550483,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "PCIE_RX0_P",
+          "mm": 4.930634918610405,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "PCIE_RX0_N",
+          "mm": 4.9720562748477155,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.04142135623731047,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "REFCLK_P",
+          "mm": 4.682106781186549,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "REFCLK_N",
+          "mm": 4.723528137423859,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.04142135623730958,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "PCIE_RX1_P",
+          "mm": 5.013477631085026,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "PCIE_RX1_N",
+          "mm": 5.054898987322334,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.041421356237307805,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "USB_D+",
+          "mm": 12.508327112068521,
+          "vias": 3,
+          "layers": [
+            "B.Cu",
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "USB_D-",
+          "mm": 12.520286414104476,
+          "vias": 3,
+          "layers": [
+            "B.Cu",
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.011959302035954522,
+        "asymmetric": false
+      },
+      {
+        "positive": {
+          "net": "USB_RX2_P",
+          "mm": 14.453250645453533,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "negative": {
+          "net": "USB_RX2_N",
+          "mm": 14.459596949289335,
+          "vias": 0,
+          "layers": [
+            "F.Cu"
+          ]
+        },
+        "deltaMm": 0.006346303835801592,
+        "asymmetric": false
+      }
+    ],
+    "power": [
+      {
+        "net": "+3V3",
+        "amps": 3,
+        "layers": [
+          {
+            "layer": "F.Cu",
+            "minWidthMm": 0.18,
+            "at": [
+              10.55,
+              13.25
+            ],
+            "thicknessMm": 0.035,
+            "fullCurrentWidthMm": 0.8976037469333805
+          },
+          {
+            "layer": "B.Cu",
+            "minWidthMm": 0.2,
+            "at": [
+              9.63,
+              12.93
+            ],
+            "thicknessMm": 0.035,
+            "fullCurrentWidthMm": 0.8976037469333805
+          }
+        ],
+        "zones": 2
+      },
+      {
+        "net": "VBUS",
+        "amps": 3,
+        "layers": [
+          {
+            "layer": "F.Cu",
+            "minWidthMm": 0.18,
+            "at": [
+              8.49,
+              14.95
+            ],
+            "thicknessMm": 0.035,
+            "fullCurrentWidthMm": 0.8976037469333805
+          }
+        ],
+        "zones": 2
+      },
+      {
+        "net": "+1V0",
+        "amps": null,
+        "layers": [
+          {
+            "layer": "F.Cu",
+            "minWidthMm": 0.18,
+            "at": [
+              10.95,
+              9.65
+            ],
+            "thicknessMm": 0.035,
+            "fullCurrentWidthMm": null
+          },
+          {
+            "layer": "B.Cu",
+            "minWidthMm": 0.22,
+            "at": [
+              14.7,
+              7.55
+            ],
+            "thicknessMm": 0.035,
+            "fullCurrentWidthMm": null
+          }
+        ],
+        "zones": 1
+      }
+    ],
+    "decoupling": [
+      {
+        "pin": "U1.16",
+        "rail": "VBUS",
+        "nearest": {
+          "ref": "C37",
+          "mm": 4.320057869982762
+        }
+      },
+      {
+        "pin": "U3.3",
+        "rail": "+3V3",
+        "nearest": {
+          "ref": "C12",
+          "mm": 4.104354395029747
+        }
+      },
+      {
+        "pin": "U1.33",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C27",
+          "mm": 2.9787413449307754
+        }
+      },
+      {
+        "pin": "U1.31",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C27",
+          "mm": 2.8097864687552314
+        }
+      },
+      {
+        "pin": "U1.25",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C26",
+          "mm": 2.741422988157791
+        }
+      },
+      {
+        "pin": "U1.30",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C27",
+          "mm": 2.6666270830395455
+        }
+      },
+      {
+        "pin": "U1.20",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C26",
+          "mm": 2.5681510858981795
+        }
+      },
+      {
+        "pin": "U1.2",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C21",
+          "mm": 2.502179050347917
+        }
+      },
+      {
+        "pin": "U2.5",
+        "rail": "VBUS",
+        "nearest": {
+          "ref": "C37",
+          "mm": 2.4400934920613184
+        }
+      },
+      {
+        "pin": "U1.36",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C29",
+          "mm": 2.223263367214961
+        }
+      },
+      {
+        "pin": "U2.3",
+        "rail": "VBUS",
+        "nearest": {
+          "ref": "C9",
+          "mm": 2.0652254719521554
+        }
+      },
+      {
+        "pin": "U1.52",
+        "rail": "+3V3",
+        "nearest": {
+          "ref": "C20",
+          "mm": 2.029999999999998
+        }
+      },
+      {
+        "pin": "U3.7",
+        "rail": "+3V3",
+        "nearest": {
+          "ref": "C19",
+          "mm": 1.8573233428781335
+        }
+      },
+      {
+        "pin": "U3.8",
+        "rail": "+3V3",
+        "nearest": {
+          "ref": "C22",
+          "mm": 1.8319525103015084
+        }
+      },
+      {
+        "pin": "U1.6",
+        "rail": "+3V3",
+        "nearest": {
+          "ref": "C24",
+          "mm": 1.8179383927955304
+        }
+      },
+      {
+        "pin": "U1.1",
+        "rail": "VBUS",
+        "nearest": {
+          "ref": "C15",
+          "mm": 1.7236298906667862
+        }
+      },
+      {
+        "pin": "U1.11",
+        "rail": "+3V3",
+        "nearest": {
+          "ref": "C24",
+          "mm": 1.5181897114655982
+        }
+      },
+      {
+        "pin": "U1.56",
+        "rail": "+3V3",
+        "nearest": {
+          "ref": "C33",
+          "mm": 1.4503103116229983
+        }
+      },
+      {
+        "pin": "U1.32",
+        "rail": "+3V3",
+        "nearest": {
+          "ref": "C28",
+          "mm": 1.3036103712382752
+        }
+      },
+      {
+        "pin": "U1.53",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C32",
+          "mm": 0.9699999999999989
+        }
+      },
+      {
+        "pin": "U1.40",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C29",
+          "mm": 0.8848163651289462
+        }
+      },
+      {
+        "pin": "U1.43",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C30",
+          "mm": 0.8848163651289462
+        }
+      },
+      {
+        "pin": "U1.46",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C31",
+          "mm": 0.8848163651289462
+        }
+      },
+      {
+        "pin": "U1.49",
+        "rail": "+1V0",
+        "nearest": {
+          "ref": "C32",
+          "mm": 0.6300000000000026
+        }
+      }
+    ]
+  },
+  "cam": {
+    "scope": "Geometric contact before drill subtraction. Gerber XY mm (Y up). Hole gaps within 1 mm. Adjacent copper sampled every ≤0.05 mm on outer pair segments; via escapes can produce gaps.",
+    "samples": 3434,
+    "probes": 284,
+    "missingCount": 0,
+    "missing": [],
+    "opens": [],
+    "shorts": [],
+    "holes": 208,
+    "gaps": [
+      {
+        "rule": "viaInner",
+        "limitMm": 0.2,
+        "minimumMm": 0.1999999999999964,
+        "below": 0,
+        "xy": [
+          6.89,
+          -19.85
+        ],
+        "layer": 2,
+        "other": "VBUS"
+      },
+      {
+        "rule": "viaOuter",
+        "limitMm": 0.2,
+        "minimumMm": 0.1999999999999964,
+        "below": 0,
+        "xy": [
+          6.89,
+          -19.85
+        ],
+        "layer": 1,
+        "other": "VBUS"
+      },
+      {
+        "rule": "componentInner",
+        "limitMm": 0.3,
+        "minimumMm": 0.40049957542313835,
+        "below": 0,
+        "xy": [
+          2.52,
+          -17.28
+        ],
+        "layer": 3,
+        "other": "VBUS"
+      },
+      {
+        "rule": "componentOuter",
+        "limitMm": 0.28,
+        "minimumMm": 0.40000000000000113,
+        "below": 0,
+        "xy": [
+          7.63,
+          -17.28
+        ],
+        "layer": 4,
+        "other": "CC2"
+      },
+      {
+        "rule": "npthOuter",
+        "limitMm": 0.2,
+        "minimumMm": 0.2004994878454437,
+        "below": 0,
+        "xy": [
+          28.5,
+          -24
+        ],
+        "layer": 1,
+        "other": "GND"
+      },
+      {
+        "rule": "npthInner",
+        "limitMm": 0.2,
+        "minimumMm": 0.2004994878454437,
+        "below": 0,
+        "xy": [
+          28.5,
+          -24
+        ],
+        "layer": 2,
+        "other": "GND"
+      }
+    ],
+    "referenceExceptions": [
+      {
+        "net": "USB_D-",
+        "under": "VBUS",
+        "layer": 3,
+        "xy": [
+          6.5,
+          -20.225
+        ],
+        "mm": 2.5281465241148147
+      },
+      {
+        "net": "USB_D+",
+        "under": "VBUS",
+        "layer": 3,
+        "xy": [
+          6.2,
+          -20.19787234042553
+        ],
+        "mm": 1.6256433630139369
+      },
+      {
+        "net": "USB_D+",
+        "under": "gap",
+        "layer": 3,
+        "xy": [
+          7.075,
+          -21.75
+        ],
+        "mm": 1.0233968908632074
+      },
+      {
+        "net": "USB_D-",
+        "under": "gap",
+        "layer": 3,
+        "xy": [
+          6.5,
+          -20.025
+        ],
+        "mm": 0.8602054200962466
+      },
+      {
+        "net": "USB_D-",
+        "under": "gap",
+        "layer": 2,
+        "xy": [
+          6.5649999999999995,
+          -21.35
+        ],
+        "mm": 0.629794665109501
+      },
+      {
+        "net": "USB_D+",
+        "under": "gap",
+        "layer": 2,
+        "xy": [
+          6.5649999999999995,
+          -21.85
+        ],
+        "mm": 0.45802669529663603
+      },
+      {
+        "net": "USB_RX1_P",
+        "under": "gap",
+        "layer": 2,
+        "xy": [
+          15.375,
+          -16.63749975
+        ],
+        "mm": 0.3288238727430865
+      },
+      {
+        "net": "USB_RX1_N",
+        "under": "gap",
+        "layer": 2,
+        "xy": [
+          15.78,
+          -17.115714285714287
+        ],
+        "mm": 0.29571428571428554
+      },
+      {
+        "net": "USB_RX1_N",
+        "under": "gap",
+        "layer": 3,
+        "xy": [
+          15.484545454545454,
+          -17.60409090909091
+        ],
+        "mm": 0.23193512870028804
+      },
+      {
+        "net": "UT2_N",
+        "under": "gap",
+        "layer": 2,
+        "xy": [
+          14.2,
+          -17.675
+        ],
+        "mm": 0.2
+      },
+      {
+        "net": "UT2_P",
+        "under": "gap",
+        "layer": 2,
+        "xy": [
+          14.8,
+          -17.675
+        ],
+        "mm": 0.2
+      },
+      {
+        "net": "USB_RX1_P",
+        "under": "gap",
+        "layer": 3,
+        "xy": [
+          15.129722222222222,
+          -16.769721861111112
+        ],
+        "mm": 0.19585233112829514
+      },
+      {
+        "net": "USB_TX2_P",
+        "under": "gap",
+        "layer": 2,
+        "xy": [
+          6.541785714285714,
+          -23.896428571428572
+        ],
+        "mm": 0.18789923482808413
+      },
+      {
+        "net": "UT2_P",
+        "under": "gap",
+        "layer": 3,
+        "xy": [
+          14.68,
+          -18.365000000000002
+        ],
+        "mm": 0.14999999999999997
+      },
+      {
+        "net": "USB_TX2_N",
+        "under": "gap",
+        "layer": 2,
+        "xy": [
+          6.5649999999999995,
+          -23.35
+        ],
+        "mm": 0.14999999999999988
+      },
+      {
+        "net": "UT2_N",
+        "under": "gap",
+        "layer": 3,
+        "xy": [
+          13.8825,
+          -18.1375
+        ],
+        "mm": 0.14849242404917506
+      },
+      {
+        "net": "USB_TX2_N",
+        "under": "gap",
+        "layer": 3,
+        "xy": [
+          7.09,
+          -23.35
+        ],
+        "mm": 0.13333333333333344
+      },
+      {
+        "net": "USB_TX2_P",
+        "under": "gap",
+        "layer": 3,
+        "xy": [
+          7.114999999999999,
+          -23.95
+        ],
+        "mm": 0.1
+      },
+      {
+        "net": "USB_D+",
+        "under": "+3V3",
+        "layer": 3,
+        "xy": [
+          11.318939393939393,
+          -17.281060606060606
+        ],
+        "mm": 0.049283199900880634
+      }
+    ],
+    "inputs": {
+      "exports/cam/gerbers/board-F_Cu.gtl": "f50e85c61e24d0b225ca05fa69e49c3cf9ce5e906c7e8e368db69f226f5e1d10",
+      "exports/cam/gerbers/board-In2_Cu.g2": "b75dacf4e250e65bafae79a98cd2b08be76759dbcf7fee913506c4d5daa5ebb4",
+      "exports/cam/gerbers/board-In1_Cu.g1": "23980b550feb0d08f94a03579f50ce651d832902228a3a3853d1bffe380b9b0a",
+      "exports/cam/gerbers/board-B_Cu.gbl": "7b189db97f02f814cab9281355278a444b54e02a215b73d0c80e8c1289a1ffe6",
+      "exports/cam/drill/board-PTH.drl": "fd3d23c26f327945c6db8fea12902fdea824466c072a04ff0db30952e10ae958",
+      "exports/cam/drill/board-NPTH.drl": "0991d0965ff45cc8a539c760df165e82d8fe9ad846c2d23393e516b5a26b24be"
+    }
+  },
+  "intent": {
+    "file": "board.intent.json",
+    "sha256": "515c4b853cff12d02157aa024a8e3331298b46e505fdfebc3c0735cf7b83dc92",
+    "data": {
+      "source": "User brief, TI TPS563201 and JMicron PDS-17001 rev 2.1",
+      "drillProfile": "jlcpcb-multilayer-1oz",
+      "railAmps": {
+        "+3V3": 3,
+        "VBUS": 3
+      },
+      "pairs": [
+        {
+          "p": "PCIE_RX0_P",
+          "n": "PCIE_RX0_N",
+          "maxSkewMm": 0.2,
+          "impedanceOhms": 85
+        },
+        {
+          "p": "PCIE_RX1_P",
+          "n": "PCIE_RX1_N",
+          "maxSkewMm": 0.2,
+          "impedanceOhms": 85
+        },
+        {
+          "p": "REFCLK_P",
+          "n": "REFCLK_N",
+          "maxSkewMm": 0.2,
+          "impedanceOhms": 100
+        },
+        {
+          "p": "USB_RX1_P",
+          "n": "USB_RX1_N",
+          "maxSkewMm": 0.2,
+          "impedanceOhms": 90
+        },
+        {
+          "p": "USB_RX2_P",
+          "n": "USB_RX2_N",
+          "maxSkewMm": 0.2,
+          "impedanceOhms": 90
+        }
+      ],
+      "requirements": [
+        {
+          "source": "User brief",
+          "requirement": "110 x 28 mm / JLC04161H-7628 / M.2 2280 PCIe x2 / USB 10 Gb/s / 3 A total at 3.3 V"
+        },
+        {
+          "source": "JMicron PDS-17001 rev 2.1",
+          "requirement": "Check TX paths end to end across C1-C8. Verify power sequence and firmware on physical prototype."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "kind": "maxSkewMm",
+        "nets": [
+          "PCIE_RX0_P",
+          "PCIE_RX0_N"
+        ],
+        "limit": 0.2,
+        "actual": 0.04142135623731047,
+        "status": "within"
+      },
+      {
+        "kind": "maxSkewMm",
+        "nets": [
+          "PCIE_RX1_P",
+          "PCIE_RX1_N"
+        ],
+        "limit": 0.2,
+        "actual": 0.041421356237307805,
+        "status": "within"
+      },
+      {
+        "kind": "maxSkewMm",
+        "nets": [
+          "REFCLK_P",
+          "REFCLK_N"
+        ],
+        "limit": 0.2,
+        "actual": 0.04142135623730958,
+        "status": "within"
+      },
+      {
+        "kind": "maxSkewMm",
+        "nets": [
+          "USB_RX1_P",
+          "USB_RX1_N"
+        ],
+        "limit": 0.2,
+        "actual": 0.06427398604550483,
+        "status": "within"
+      },
+      {
+        "kind": "maxSkewMm",
+        "nets": [
+          "USB_RX2_P",
+          "USB_RX2_N"
+        ],
+        "limit": 0.2,
+        "actual": 0.006346303835801592,
+        "status": "within"
+      }
+    ],
+    "manual": [
+      "110 x 28 mm / JLC04161H-7628 / M.2 2280 PCIe x2 / USB 10 Gb/s / 3 A total at 3.3 V (User brief)",
+      "Check TX paths end to end across C1-C8. Verify power sequence and firmware on physical prototype. (JMicron PDS-17001 rev 2.1)",
+      "PCIE_RX0_P/PCIE_RX0_N impedance 85 Ω",
+      "PCIE_RX1_P/PCIE_RX1_N impedance 85 Ω",
+      "REFCLK_P/REFCLK_N impedance 100 Ω",
+      "USB_RX1_P/USB_RX1_N impedance 90 Ω",
+      "USB_RX2_P/USB_RX2_N impedance 90 Ω"
+    ],
+    "scope": "Straight track minima and per-net length differences only. Missing tracks, impedance and datasheet requirements need independent review.",
+    "overrides": {}
+  },
+  "drillScreen": {
+    "status": "partial",
+    "scope": "Nominal centered round through drills and simple lands only. This drill screen excludes slots, copper clearances, return paths and exported CAM.",
+    "layers": 4,
+    "profile": "jlcpcb-multilayer-1oz",
+    "limits": {
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities (2026-12-17)",
+      "platedRingMm": 0.15,
+      "viaRingMm": 0.05,
+      "padHoleGapMm": 0.45,
+      "viaHoleGapMm": 0.2
+    },
+    "holes": 204,
+    "failedRules": [],
+    "results": [
+      {
+        "rule": "platedRingMm",
+        "minimumMm": 1.1,
+        "limitMm": 0.15,
+        "belowLimit": 0,
+        "worst": [
+          {
+            "id": "H1.1",
+            "x": 106.75,
+            "y": 14,
+            "radius": 1.1,
+            "via": false
+          }
+        ]
+      },
+      {
+        "rule": "viaRingMm",
+        "minimumMm": 0.1,
+        "limitMm": 0.05,
+        "belowLimit": 0,
+        "worst": [
+          {
+            "id": "1458cb4c-39b2-419d-9380-68d7ef5a78da",
+            "x": 6.89,
+            "y": 20.35,
+            "radius": 0.1,
+            "via": true
+          }
+        ]
+      },
+      {
+        "rule": "viaHoleGapMm",
+        "minimumMm": 0.30000000000000004,
+        "limitMm": 0.2,
+        "belowLimit": 0,
+        "worst": [
+          {
+            "id": "1458cb4c-39b2-419d-9380-68d7ef5a78da",
+            "x": 6.89,
+            "y": 20.35,
+            "radius": 0.1,
+            "via": true
+          },
+          {
+            "id": "a98a926c-b144-4846-a8da-47359fd6226a",
+            "x": 6.89,
+            "y": 19.85,
+            "radius": 0.1,
+            "via": true
+          }
+        ]
+      },
+      {
+        "rule": "padHoleGapMm",
+        "minimumMm": 0.48862579895772273,
+        "limitMm": 0.45,
+        "belowLimit": 0,
+        "worst": [
+          {
+            "id": "J2.NPTH",
+            "x": 28.5,
+            "y": 24,
+            "radius": 0.55,
+            "via": false
+          },
+          {
+            "id": "7eeadf28-2b05-4b3f-8bcc-7e9025fbc550",
+            "x": 29.095,
+            "y": 23,
+            "radius": 0.125,
+            "via": true
+          }
+        ]
+      }
+    ],
+    "viaProcess": {
+      "requireFillCap": 0,
+      "missingAttributes": 0,
+      "examples": []
+    },
+    "skippedCount": 4,
+    "skippedExamples": [
+      "J1.S1",
+      "J1.S1",
+      "J1.S1",
+      "J1.S1"
+    ]
+  },
+  "projectDependencies": {
+    "revision": "da4c2ea4ac8b826d2335a82a437cb8e82630167760e90d072d25a4de1619d458",
+    "files": [
+      {
+        "path": "board.kicad_dru",
+        "sha256": null
+      },
+      {
+        "path": "board.kicad_pro",
+        "sha256": "fdb53efb6385b766b85ee7bf071b7053b31c033490abd3cc3f126abc0d405593"
+      },
+      {
+        "path": "fp-lib-table",
+        "sha256": "e2d1a8de620bc4ea205e2a26ae070ac4e4b645f9e1fd74646fb962a4058e6e14"
+      },
+      {
+        "path": "libraries/Adapter.kicad_sym",
+        "sha256": "928b80ac125f58fe384fd58f3fce2219712c3a89f87e4349b87d4e14533b9fc2"
+      },
+      {
+        "path": "libraries/Adapter.pretty/JMS583_QFN64_8x8_P0.4_EP4.46.kicad_mod",
+        "sha256": "b1578d839e37c6379365f393891deed0f51065499c9aa9f6ed554e8df1661633"
+      },
+      {
+        "path": "libraries/Adapter.pretty/TE_1-2199230-6_KeyM.kicad_mod",
+        "sha256": "ce9c939c0a0c2dd2dc288810fc1a8ed9cbc18b718e416bd6a9543b0eb708e780"
+      },
+      {
+        "path": "sym-lib-table",
+        "sha256": "879545c8be85b6ea9e3966c388bce33fb8cb26158092fab3a00de476ef84f24d"
+      }
+    ],
+    "unresolved": [
+      "library:Capacitor_SMD:${KICAD10_FOOTPRINT_DIR}/Capacitor_SMD.pretty",
+      "library:Connector_USB:${KICAD10_FOOTPRINT_DIR}/Connector_USB.pretty",
+      "library:Crystal:${KICAD10_FOOTPRINT_DIR}/Crystal.pretty",
+      "library:Inductor_SMD:${KICAD10_FOOTPRINT_DIR}/Inductor_SMD.pretty",
+      "library:MountingHole:${KICAD10_FOOTPRINT_DIR}/MountingHole.pretty",
+      "library:Package_SO:${KICAD10_FOOTPRINT_DIR}/Package_SO.pretty",
+      "library:Package_TO_SOT_SMD:${KICAD10_FOOTPRINT_DIR}/Package_TO_SOT_SMD.pretty",
+      "library:Resistor_SMD:${KICAD10_FOOTPRINT_DIR}/Resistor_SMD.pretty"
+    ],
+    "external": [
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step:step",
+        "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step:step",
+        "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step:step",
+        "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step:step",
+        "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step:step",
+        "sha256": null
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step:step",
+        "sha256": "d2a89df82ee5f0f56ef23ee59c8161b8d4e92af2b21959d72778316dde3f9f22"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Coilcraft_XAL4020-XXX.step:step",
+        "sha256": "ccccee60d1c700cb295b890024e8da4e4d7507b6b69039c751b6dcc3e91bd3ee"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Sunlord_SWPA3015S.step:step",
+        "sha256": "e4400c1c54b83dc74d7eec5cd1fb45d05904efb3cd046c55b482f8d5d75e3ee6"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step:step",
+        "sha256": "07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step:step",
+        "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635"
+      },
+      {
+        "declared": "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step:step",
+        "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb"
+      }
+    ]
+  },
+  "schematicHierarchy": {
+    "scope": "complete saved hierarchy",
+    "aggregateRevision": "506f633ee3e8f27f85a8cf52f27ad1428ecee689cfd3f050ac2563a71338c07c",
+    "referencedSheetCount": 1,
+    "complete": true,
+    "source": {
+      "hierarchy": "native-kicad-project",
+      "electrical": "packaged-kicad-cli-netlist",
+      "kicadCli": {
+        "path": "kicad-cli",
+        "version": "10.99.0"
+      }
+    }
+  },
+  "pinChecks": [
+    {
+      "check": {
+        "pad": "U1.1",
+        "net": "VBUS"
+      },
+      "actual": {
+        "x": 10.95,
+        "y": 9.25,
+        "side": "F.Cu"
+      },
+      "actualNet": "VBUS",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches VBUS"
+    },
+    {
+      "check": {
+        "pad": "U1.2",
+        "net": "+1V0"
+      },
+      "actual": {
+        "x": 10.95,
+        "y": 9.65,
+        "side": "F.Cu"
+      },
+      "actualNet": "+1V0",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches +1V0"
+    },
+    {
+      "check": {
+        "pad": "U1.6",
+        "net": "+3V3"
+      },
+      "actual": {
+        "x": 10.95,
+        "y": 11.25,
+        "side": "F.Cu"
+      },
+      "actualNet": "+3V3",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches +3V3"
+    },
+    {
+      "check": {
+        "pad": "U1.39",
+        "net": "REXT"
+      },
+      "actual": {
+        "x": 18.75,
+        "y": 12.85,
+        "side": "F.Cu"
+      },
+      "actualNet": "REXT",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches REXT"
+    },
+    {
+      "check": {
+        "pad": "U1.60",
+        "net": "GND"
+      },
+      "actual": {
+        "x": 13.45,
+        "y": 8.35,
+        "side": "F.Cu"
+      },
+      "actualNet": "GND",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches GND"
+    },
+    {
+      "check": {
+        "pad": "U1.64",
+        "net": "CORE_SW"
+      },
+      "actual": {
+        "x": 11.85,
+        "y": 8.35,
+        "side": "F.Cu"
+      },
+      "actualNet": "CORE_SW",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches CORE_SW"
+    },
+    {
+      "check": {
+        "pad": "U1.65",
+        "net": "GND"
+      },
+      "actual": {
+        "x": 14.85,
+        "y": 12.25,
+        "side": "F.Cu"
+      },
+      "actualNet": "GND",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches GND"
+    },
+    {
+      "check": {
+        "pad": "U2.1",
+        "net": "GND"
+      },
+      "actual": {
+        "x": 4.6625,
+        "y": 9.65,
+        "side": "F.Cu"
+      },
+      "actualNet": "GND",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches GND"
+    },
+    {
+      "check": {
+        "pad": "U2.2",
+        "net": "SW"
+      },
+      "actual": {
+        "x": 4.6625,
+        "y": 10.6,
+        "side": "F.Cu"
+      },
+      "actualNet": "SW",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches SW"
+    },
+    {
+      "check": {
+        "pad": "U2.3",
+        "net": "VBUS"
+      },
+      "actual": {
+        "x": 4.6625,
+        "y": 11.549999999999999,
+        "side": "F.Cu"
+      },
+      "actualNet": "VBUS",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches VBUS"
+    },
+    {
+      "check": {
+        "pad": "U2.4",
+        "net": "FB"
+      },
+      "actual": {
+        "x": 6.9375,
+        "y": 11.549999999999999,
+        "side": "F.Cu"
+      },
+      "actualNet": "FB",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches FB"
+    },
+    {
+      "check": {
+        "pad": "U2.5",
+        "net": "VBUS"
+      },
+      "actual": {
+        "x": 6.9375,
+        "y": 10.6,
+        "side": "F.Cu"
+      },
+      "actualNet": "VBUS",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches VBUS"
+    },
+    {
+      "check": {
+        "pad": "U2.6",
+        "net": "BOOT"
+      },
+      "actual": {
+        "x": 6.9375,
+        "y": 9.65,
+        "side": "F.Cu"
+      },
+      "actualNet": "BOOT",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches BOOT"
+    },
+    {
+      "check": {
+        "pad": "J1.A2",
+        "net": "USB_TX1_P"
+      },
+      "actual": {
+        "x": 7.54,
+        "y": 19.1,
+        "side": "F.Cu"
+      },
+      "actualNet": "USB_TX1_P",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches USB_TX1_P"
+    },
+    {
+      "check": {
+        "pad": "J1.A11",
+        "net": "USB_RX2_P"
+      },
+      "actual": {
+        "x": 7.54,
+        "y": 24.1,
+        "side": "F.Cu"
+      },
+      "actualNet": "USB_RX2_P",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches USB_RX2_P"
+    },
+    {
+      "check": {
+        "pad": "J1.B2",
+        "net": "USB_TX2_P"
+      },
+      "actual": {
+        "x": 6.24,
+        "y": 23.85,
+        "side": "F.Cu"
+      },
+      "actualNet": "USB_TX2_P",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches USB_TX2_P"
+    },
+    {
+      "check": {
+        "pad": "J1.B11",
+        "net": "USB_RX1_P"
+      },
+      "actual": {
+        "x": 6.24,
+        "y": 19.35,
+        "side": "F.Cu"
+      },
+      "actualNet": "USB_RX1_P",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches USB_RX1_P"
+    },
+    {
+      "check": {
+        "pad": "J2.49",
+        "net": "PCIE_TX0_P"
+      },
+      "actual": {
+        "x": 23.225,
+        "y": 11.25,
+        "side": "F.Cu"
+      },
+      "actualNet": "PCIE_TX0_P",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches PCIE_TX0_P"
+    },
+    {
+      "check": {
+        "pad": "J2.43",
+        "net": "PCIE_RX0_P"
+      },
+      "actual": {
+        "x": 23.225,
+        "y": 12.75,
+        "side": "F.Cu"
+      },
+      "actualNet": "PCIE_RX0_P",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches PCIE_RX0_P"
+    },
+    {
+      "check": {
+        "pad": "J2.37",
+        "net": "PCIE_TX1_P"
+      },
+      "actual": {
+        "x": 23.225,
+        "y": 14.25,
+        "side": "F.Cu"
+      },
+      "actualNet": "PCIE_TX1_P",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches PCIE_TX1_P"
+    },
+    {
+      "check": {
+        "pad": "J2.31",
+        "net": "PCIE_RX1_P"
+      },
+      "actual": {
+        "x": 23.225,
+        "y": 15.75,
+        "side": "F.Cu"
+      },
+      "actualNet": "PCIE_RX1_P",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches PCIE_RX1_P"
+    },
+    {
+      "check": {
+        "pad": "J2.55",
+        "net": "REFCLK_P"
+      },
+      "actual": {
+        "x": 23.225,
+        "y": 9.75,
+        "side": "F.Cu"
+      },
+      "actualNet": "REFCLK_P",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches REFCLK_P"
+    },
+    {
+      "check": {
+        "pad": "J2.50",
+        "net": "PERST#"
+      },
+      "actual": {
+        "x": 30.775,
+        "y": 11,
+        "side": "F.Cu"
+      },
+      "actualNet": "PERST#",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches PERST#"
+    },
+    {
+      "check": {
+        "pad": "J2.52",
+        "net": "CLKREQ#"
+      },
+      "actual": {
+        "x": 30.775,
+        "y": 10.5,
+        "side": "F.Cu"
+      },
+      "actualNet": "CLKREQ#",
+      "path": [],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches CLKREQ#"
+    },
+    {
+      "check": {
+        "pad": "J1.A5",
+        "net": "GND",
+        "through": [
+          "R3"
+        ]
+      },
+      "actual": {
+        "x": 7.54,
+        "y": 20.6,
+        "side": "F.Cu"
+      },
+      "actualNet": "GND",
+      "path": [
+        {
+          "ref": "R3",
+          "value": "5.1k",
+          "from": "CC1",
+          "to": "GND"
+        }
+      ],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches GND"
+    },
+    {
+      "check": {
+        "pad": "J1.B5",
+        "net": "GND",
+        "through": [
+          "R4"
+        ]
+      },
+      "actual": {
+        "x": 6.24,
+        "y": 22.35,
+        "side": "F.Cu"
+      },
+      "actualNet": "GND",
+      "path": [
+        {
+          "ref": "R4",
+          "value": "5.1k",
+          "from": "CC2",
+          "to": "GND"
+        }
+      ],
+      "candidates": [],
+      "status": "match",
+      "reason": "reaches GND"
+    }
+  ],
+  "pinScope": "Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.",
+  "violations": [],
+  "unconnected": [],
+  "schematicParity": [],
+  "counts": {
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0
+  },
+  "raw": {
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-17T18:12:16",
+    "ignored_checks": [
+      {
+        "description": "Footprint has no courtyard defined",
+        "key": "missing_courtyard"
+      },
+      {
+        "description": "Track endpoint not centered on via",
+        "key": "track_not_centered_on_via"
+      },
+      {
+        "description": "Tuning profile track geometries",
+        "key": "tuning_profile_track_geometries"
+      },
+      {
+        "description": "Footprint doesn't match symbol's footprint filters",
+        "key": "footprint_filters_mismatch"
+      },
+      {
+        "description": "Footprint component type doesn't match footprint pads",
+        "key": "footprint_type_mismatch"
+      }
+    ],
+    "included_severities": [
+      "error",
+      "warning",
+      "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": []
+  },
+  "schematicParityChecked": true,
+  "pcbRevision": {
+    "sha256": "6d1942b5f98dabda066ceadb5caf0b7522c008d787e5a0f50a59e9f6bf5df262",
+    "bytes": 711478
+  },
+  "checkScope": {
+    "cli": "10.99.0",
+    "severity": "all",
+    "parity": true,
+    "refill": true,
+    "dependencies": "da4c2ea4ac8b826d2335a82a437cb8e82630167760e90d072d25a4de1619d458"
+  },
+  "changes": {
+    "from": "b1fd902d76ba9c21aa5e7b3b1eb83f5d0765bcd6f97a93fa1c85b92594334e85",
+    "added": [],
+    "retained": 0,
+    "removed": 0
+  }
+}

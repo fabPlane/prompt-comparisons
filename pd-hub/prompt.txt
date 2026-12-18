@@ -1,0 +1,7 @@
+Design a USB-C PD hub using fabPlane. A 24 V, 6 A DC barrel jack powers it. One USB-C port connects to the computer for data only, and the hub must never feed power back into it. Two USB-C outputs each supply USB PD at 5, 9 and 15 V up to 3 A, and 20 V up to 2.25 A. Two USB-A outputs supply 5 V at 1.5 A each with BC1.2 CDP charging. All four outputs must run at full power at once, and every USB link supports 5 Gb/s and USB 2.0. Add a full-size SD card slot, an SWD programming header and nine status LEDs: power, fault, one next to each of the five USB ports that shows a device is connected, and a second one next to each PD port that shows a PD contract is made.
+
+Use two USB5744 hubs, one behind the other, a GL3224-OIY04 card reader, an STM32G0B1CBT6 for PD and the LEDs, a TPS55289 and an HD3SS3212 for each PD port, an LMR51450 for 5 V and an HD3SS3220 on the computer port. Include the power switching, VCONN, discharge and protection the ports need. Firmware is not part of this job.
+
+The board is 100 × 80 mm with 4 layers on JLCPCB's JLC04161H-7628 stackup and an M3 mounting hole in each corner. Put the jack and the computer port on one long edge, the four USB outputs on the other, and the SD slot on a short edge. Route every 5 Gb/s pair as a 90 Ω differential pair. Stay within JLCPCB's 4-layer limits. Prefer parts JLCPCB stocks and list any exceptions.
+
+Give me the schematic, the routed board, Gerber and drill files, a parts list and a short report of what you checked.

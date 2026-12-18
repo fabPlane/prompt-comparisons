@@ -1,0 +1,11 @@
+DRC (board.kicad_pcb, severity=all, zones refilled, parity=checked): 0 errors, 0 warnings, 0 unconnected, 0 parity. Report: reports/drc.json
+Drill screen: partial (860 holes, 27 skipped items). Nominal via drills by type. Rings and gaps cover centered round through drills and simple lands only. This drill screen excludes slots, copper clearances, return paths and exported CAM.
+  viaDrillMm: minimum 0.2000 mm across 822 at 194.000,97.000. No limit supplied.
+Via processing: 412 need fill/cap, 0 missing attributes. Review board_export target=vias and confirm supplier process.
+Electrical screen: 45 candidate pairs, 0 candidate rails, 0 IC supply pads. Candidate pairs by name, straight segments per net only (series parts split paths). IC-to-grounded-cap pad distance is a proximity proxy. Full-current IPC-2221 width at 20 C rise ignores parallel copper, zones and branch currents. No impedance, thermal or load qualification.
+  C11TX_P/C11TX_N: Δ 3.5728 mm (unequal via counts or layers)
+  LINKD_P/LINKD_N: Δ 2.0083 mm (unequal via counts or layers)
+  A2D_P/A2D_N: Δ 1.0243 mm (unequal via counts or layers)
+CAM screen unavailable: Error: Curved region
+Since previous PCB check (cb76e7c860a3): 0 new, 0 repeated, 0 no longer reported.
+Complete saved-hierarchy ERC measured by packaged kicad-cli 10.99.0 for aggregate revision 7e0e49b12e9392be64d5c7b7f18ecb9c8b2625198fdefeddf64089eff57d2614 across 1 referenced sheet(s): 0 errors, 0 warnings

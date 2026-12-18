@@ -1,0 +1,23 @@
+# QUAD • Rev A engineering review
+2026-12-18 · **Hold fabrication** · No firmware included
+
+## Observed
+
+- KiCad 10.99, 290 footprints including four M3 clearances. The 100 × 80 mm profile is measured at the Edge.Cuts centerline. Cut at that centerline, not at the outside of the 0.08 mm plot stroke. J1 assumes a 5.5 × 2.0 mm center-positive plug.
+- Four copper layers using the [JLC04161H-7628 dimensions](https://jlcpcb.com/impedance). F.Cu and B.Cu carry signals and local power. In1.Cu is ground. In2.Cu is split between 24 V and 5 V with some routing. Outer copper 35 µm, inner 15.2 µm, outer dielectric 0.2104 mm, core 1.065 mm. Nominal 1.6 mm. The B.Cu return path over split power requires review.
+- J2 VBUS connects only to C79, D15, R23 and R24. The two resistive paths feed the HD3SS3220 detector and the hub and MCU sense divider. No intentional supply connection. Test leakage into an unpowered host, reversed attachment order, cable orientations and shorts before use.
+- U1 serves GL3224, U2 and both PD ports. U2 ports 1 and 2 serve the Type-A jacks. Pin 40 has a 10 kΩ pull-down for [USB5744 BC1.2](https://ww1.microchip.com/downloads/en/DeviceDoc/USB5744-Hardware-Design-Checklist-00002970A.pdf). U10 provides current limiting and fault feedback. Each PD channel uses TPS55289, HD3SS3212, [TCPP02-M18](https://www.st.com/resource/en/datasheet/tcpp02-m18.pdf), two opposing FETs, current sensing and integrated VCONN and discharge control.
+
+## Before fabrication
+
+1. **Rework SuperSpeed routing.** 90 Ω is a target. The nominal 0.25 mm width and 0.15 mm gap are preliminary. Traces neck down to 0.10 mm and separate, including around ESD and switch pads. Check the complete channels with a field solver, tune skew and return vias, obtain fabricator impedance approval and verify with coupons and eye tests. The supplied pair CSV sums track lengths per named net, including branches. It excludes vertical via travel and separates sections at series capacitors and switches.
+2. **Validate power and thermal margins.** The 24 V × 6 A supply allows 144 W. Maximum outputs total 105 W. At an assumed 90% end-to-end efficiency the port loads draw 116.7 W, leaving 27.3 W for overhead. The 5 V buck has 2 A nominal headroom after the Type-A loads, shared by reader, VCONN and other 5 V loads. Check effective MLCC values, inductor saturation, input fuse and surge clamp, feedback stability, switching loops, copper constrictions and via temperature rise. Test at 5/9/15 V × 3 A and 20 V × 2.25 A per C port with both A ports loaded. No load, thermal or protection testing has occurred.
+3. **Verify land patterns and sourcing.** Audit custom RYQ21, TCPP02 and RKS20 against dimensioned drawings, including paste and thermal pads. Verify LMR51450 DRR, hub and reader EP sizes, TPD1E05U06 DPY fit, connector seating and SD switches. Obtain approval for resin-filled, copper-capped vias. BOM catalog matches do not establish inventory. Unmatched parts are flagged and passives require final MPN selection.
+4. **Check startup and control.** Firmware must configure and release the hubs over separate SMBus interfaces, handle both UCPD channels, select orientation, enforce PDO and current limits, and drive indicators. Verify access to runtime USB attach state, particularly for the A ports. Power enable alone does not prove attachment. Confirm unused port disable, reader power sequencing and reset defaults. No enumeration, CDP, SD or PD behavior has been demonstrated.
+
+## Verification scope
+
+- KiCad DRC, PCB-to-schematic parity, unconnected pads and ERC all returned zero errors and zero warnings. Custom schematic symbols use passive pins, so ERC cannot establish driver compatibility, supply direction or correct vendor pin assignments.
+- Of 38 SuperSpeed net sections, three have unequal via counts. The largest P/N copper difference is 4.50 mm on C12R. Of 1,054.6 mm of summed SuperSpeed track, 185.4 mm (17.6%) is narrower than nominal. There is no impedance sign-off.
+- Fabdesk's JLCPCB multilayer drill screen found no violations in evaluated geometry. It skipped 27 items including slots and did not enforce a via drill limit. The board has 822 through vias at 0.20 mm drill and 0.40 mm land. All are specified filled and capped, including the 412 identified as requiring this process.
+- Fabdesk could not parse curved CAM regions. KiCad's Gerber reader independently parsed 11 Gerbers and both Excellon files in strict mode. Profile centerlines, M3 drill coordinates and all 822 via drill centers matched the design to file precision. This does not verify CAM net connectivity or supplier DFM.
